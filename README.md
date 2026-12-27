@@ -4,11 +4,13 @@ Jogo de adivinhar linhas de autocarro da Área Metropolitana de Lisboa pelo perc
 
 Joga em https://mateusjdomingos.github.io/qual-e-a-carreira/
 
-É um site estático, sem servidor nem compilação.
+O jogo é um site estático, sem compilação. Só a classificação do dia usa um servidor.
 
 - `index.html`: o jogo
 - `linhas.json`: percursos, concelhos e frequência de cada linha
 - `mapa.json`: mapa simples, limites dos concelhos e nomes dos lugares
+- `diario.json`: resumo das linhas, usado pelo servidor para refazer o sorteio do dia
+- `servidor/worker.js`: classificação do desafio diário (Cloudflare Worker com uma base de dados D1 ligada como `DB`)
 - `auditoria.csv`: verificação de cada traçado contra as paragens oficiais
 
 ## Pôr online com o GitHub Pages
@@ -30,3 +32,9 @@ O mapa usa os mosaicos de tile.openstreetmap.org, sujeitos à [política de util
 ## Dados
 
 Recolhidos a 26 de dezembro de 2026. Carris Metropolitana (CC BY 4.0), Carris, TML (MobiCascais e TCB) e CAOP da Direção-Geral do Território. Projeto independente, sem ligação aos operadores.
+
+## Classificação
+
+O endereço do servidor está em `<meta name="api">`, no `index.html`. Sem essa linha, o jogo funciona sem classificação. Se mudares de domínio, acrescenta-o a `ORIGENS` em `servidor/worker.js` e publica o Worker outra vez. Se mudares `linhas.json`, atualiza também o `diario.json`.
+
+Para apagar um resultado, na consola da base de dados D1: `DELETE FROM resultados WHERE dia='AAAAMMDD' AND nome='alcunha';`
