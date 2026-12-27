@@ -46,6 +46,7 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 <h1>Qual é a carreira?</h1>
 <p>Um percurso real da Área Metropolitana de Lisboa desenha-se no mapa. Escreve o número da linha em 30 segundos.</p>
 <button id="daily" class="big" disabled><span>Desafio de hoje</span><small id="dinfo">A carregar as linhas…</small></button>
+<button class="lt" id="rk" hidden>Classificação de hoje</button>
 <form id="f">
 <fieldset><legend>Operador</legend><div class="seg" id="s-op"></div></fieldset>
 <fieldset><legend>Concelhos</legend><details id="zd"><summary id="zs"></summary><div class="seg" id="zq"><button type="button" data-z="">Toda a AML</button><button type="button" data-z="n">Margem norte</button><button type="button" data-z="s">Margem sul</button></div><div class="seg" id="s-con"></div></details><small id="zt">Também podes tocar nos concelhos no mapa.</small></fieldset>
@@ -61,7 +62,7 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 <details><summary>Como se joga</summary>
 <p>Tens um só palpite por linha. Um número que não existe não conta como erro.</p>
 <p>Uma linha fácil vale 100 pontos, uma média 150 e uma difícil 250. Cada segundo que sobra vale mais 2. </p>
-<p>Podes pedir três dicas. A primeira mostra a cor oficial e o operador. A segunda dá os concelhos, o comprimento e um dos terminais. A terceira dá o outro terminal e um algarismo do número. Cada dica tira 25 pontos numa linha fácil, 35 numa média e 50 numa difícil.</p>
+<p>Podes pedir três dicas. A primeira mostra a cor oficial e o operador. A segunda dá os concelhos, o comprimento e um dos terminais. A terceira dá o outro terminal e um algarismo do número. As dicas são cada vez mais caras: tiram 15, 25 e 35 pontos numa linha fácil, 20, 35 e 50 numa média, e 30, 50 e 70 numa difícil.</p>
 <p>A partida sem fim acaba ao terceiro erro. O desafio de hoje é igual para toda a gente e muda à meia-noite.</p>
 <p>A dificuldade vem da frequência: as linhas com mais viagens são as fáceis. Os elétricos também contam como fáceis e as carreiras de bairro da Carris como difíceis. Se escolheres concelhos, a dificuldade passa a comparar só as linhas dessa zona.</p>
 <p>Uma linha pertence a um concelho se tiver lá pelo menos uma paragem.</p>
@@ -92,18 +93,21 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 
 <style>
 #end .tot{font:700 76px/1 "Barlow Condensed",sans-serif}#lst{display:grid;gap:4px}#lst button{display:grid;grid-template-columns:74px 1fr auto;gap:10px;align-items:center;text-align:left;background:#fff;color:#17171a;padding:6px 10px;font:500 15px/1.25 Barlow,sans-serif}#lst button b{font:700 23px "Barlow Condensed",sans-serif}#lst .no{color:#c0002f}#lst .ok{color:#0b7a3e}#lst i{font-style:normal;font-weight:600}
-#lst b,#res b{border-radius:5px;text-align:center;padding:4px 3px;line-height:1.1}#find{gap:12px}#q{flex:none}#res{display:grid;gap:4px;align-content:start}#res button{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;text-align:left;background:#fff;color:#17171a;padding:6px 10px;font:500 15px/1.25 Barlow,sans-serif}#res b{font:700 23px "Barlow Condensed",sans-serif}#res button[aria-pressed=true]{background:#17171a;color:#fff}#res small{display:block;font-size:13px;opacity:.8}
+#lst b,#res b{border-radius:5px;text-align:center;padding:4px 3px;line-height:1.1}#daily+#rk{margin-top:-8px}.rank{background:#fff;color:#17171a;border-radius:8px;padding:14px}.rank h3{font:700 23px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px}.rank p{font-size:15px;margin:8px 0 0}.rank form{background:none;padding:0;display:block}.rank label{font-size:15px;font-weight:600;display:block;margin-bottom:6px}.rank .row button{background:#17171a;color:#fff}.rank ol{list-style:none;margin:0;padding:0}.rank li{display:grid;grid-template-columns:30px minmax(0,1fr) auto auto;gap:10px;align-items:baseline;padding:8px 6px;border-bottom:1px solid #e3e0d6;font-size:16px}.rank li>b{font:700 21px "Barlow Condensed",sans-serif}.rank li span{overflow-wrap:anywhere}.rank li small{color:#5a5a60;font-size:14px}.rank li.eu{background:#ffd400;border-radius:5px}#find{gap:12px}#q{flex:none}#res{display:grid;gap:4px;align-content:start}#res button{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;text-align:left;background:#fff;color:#17171a;padding:6px 10px;font:500 15px/1.25 Barlow,sans-serif}#res b{font:700 23px "Barlow Condensed",sans-serif}#res button[aria-pressed=true]{background:#17171a;color:#fff}#res small{display:block;font-size:13px;opacity:.8}
 </style>
 <section id="end" class="side" hidden><h1 id="eh"></h1><div class="tot" id="et"></div><p id="ep"></p><div id="lst"></div>
+<div class="rank" id="er" hidden></div>
 <button class="big" id="copy"><span>Desafiar amigos</span><small id="cs">Copiar resultado</small></button><textarea id="ct" hidden readonly rows="5" aria-label="Texto para partilhar"></textarea>
 <button class="lt" id="again">Jogar outra vez</button><button class="lt" id="back">Início</button></section>
+<section id="rank" class="side" hidden><button class="lt" id="rb" style="align-self:start">Voltar</button><h2 style="font-size:36px;line-height:1;margin:0">Classificação de hoje</h2><div class="rank" id="rr"></div></section>
 <section id="find" class="side" hidden><button class="lt" id="fb" style="align-self:start">Voltar</button><h2 style="font-size:36px;line-height:1;margin:0">Explorar as linhas</h2><input id="q" type="search" aria-label="Procurar linha" placeholder="Número, lugar ou concelho"><p id="qn" style="font-size:15px"></p><div id="res"></div></section>
 
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),KX=86800,OX=-9.1*KX,CW=360*KX,MY=la=>-Math.log(Math.tan(Math.PI/4+la*Math.PI/360))*CW/(2*Math.PI),OY=MY(38.72);
 const OP={CM:'Carris Metropolitana',CA:'Carris',MC:'MobiCascais',TC:'TCB'},LIV={CM:'#fdb71a',CA:'#ffdc00',MC:'#31bcad',TC:'#97d700'},DF=['Fácil','Média','Difícil'],BASE=[100,150,250],
-/* pontos que cada dica tira: fácil, média, difícil */
-CUSTO=[25,35,50],
+/* pontos que tira cada dica (1.ª, 2.ª, 3.ª) nas fáceis, médias e difíceis */
+CUSTO=[[15,25,35],[20,35,50],[30,50,70]],
+desconto=(d,h)=>CUSTO[d].slice(0,h).reduce((a,c)=>a+c,0),
 COR={'#C61D23':'vermelha, linha Longa','#3D85C6':'azul, linha Próxima','#FDB71A':'amarela, linha Rápida','#BB3E96':'rosa, linha Inter-regional','#0C807E':'verde-azulada, linha Mar','#2A9057':'verde','#00AEEF':'azul','#8C8C99':'cinzenta','#EC008C':'rosa','#ED1C24':'vermelha','#F7941E':'laranja','#FFDC00':'amarela','#2FB61E':'verde-lima','#091B7D':'azul-escura','#31BCAD':'azul-turquesa, a cor da operadora','#97D700':'verde, a cor da operadora'},
 tinta=h=>{const v=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return v[0]*.3+v[1]*.59+v[2]*.11>150?'#17171a':'#fff'},chapa=l=>`background:${l.hx};color:${tinta(l.hx)}`,calmMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('carreira.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('carreira.'+k,JSON.stringify(v))}catch{}}};
@@ -155,8 +159,8 @@ m.onpointerup=e=>{pt.delete(e.pointerId);if(dn&&Math.hypot(e.clientX-dn[0],e.cli
 const[a,b]=$('zoom').children;a.onclick=()=>zoomAt(1.6);b.onclick=()=>zoomAt(1/1.6)}
 
 /* ecrãs */
-const view=v=>{for(const i of['home','play','end','find'])$(i).hidden=i!=v;if(v=='home'){sel.clear();for(const n of G?.keep||pf.con||[])sel.add(n);sync();idle()}};
-const idle=(ms=0)=>{if(!L.length)return;const pl=poolOf(opNow(),[...sel]),e0=pl.filter(l=>l.km>5),e1=e0.filter(l=>l.df==0),e=e0.length?e0:pl.length?pl:L,mix=[...e].sort(()=>Math.random()-.5),pick=[],near=(a,b)=>{const p=a.pts[a.pts.length>>1],q=b.pts[b.pts.length>>1];return Math.hypot(p[0]-q[0],p[1]-q[1])<3500};for(const ok of[l=>!pick.some(x=>x.hx==l.hx||near(x,l)),l=>!pick.some(x=>x.hx==l.hx)||pick.length<3])for(const l of mix)if(pick.length<6&&!pick.includes(l)&&ok(l))pick.push(l);shows=pick.map(l=>({l,c:l.hx,w:5,ms:4000,bus:LIV[l.o]}));fit(sel.size&&M?M.con.filter(m=>sel.has(m.n)).map(m=>({pts:m.pts})):shows.map(s=>s.l),ms);paint();const s=store.get('stats',{n:0,ok:0,best:0,run:0});$('stats').textContent=s.n?`Já acertaste ${s.ok} de ${s.n} linhas. Melhor partida: ${s.best} pontos. Maior sequência: ${s.run}.`:'';const d=store.get('dia',{});$('dinfo').textContent=d.k==today()?`Feito: ${d.pts} pontos`:'5 linhas, iguais para todos'};
+const view=v=>{for(const i of['home','play','end','find','rank'])$(i).hidden=i!=v;if(v=='home'){sel.clear();for(const n of G?.keep||pf.con||[])sel.add(n);sync();idle()}};
+const idle=(ms=0)=>{if(!L.length)return;const pl=poolOf(opNow(),[...sel]),e0=pl.filter(l=>l.km>5),e1=e0.filter(l=>l.df==0),e=e0.length?e0:pl.length?pl:L,mix=[...e].sort(()=>Math.random()-.5),pick=[],near=(a,b)=>{const p=a.pts[a.pts.length>>1],q=b.pts[b.pts.length>>1];return Math.hypot(p[0]-q[0],p[1]-q[1])<3500};for(const ok of[l=>!pick.some(x=>x.hx==l.hx||near(x,l)),l=>!pick.some(x=>x.hx==l.hx)||pick.length<3])for(const l of mix)if(pick.length<6&&!pick.includes(l)&&ok(l))pick.push(l);shows=pick.map(l=>({l,c:l.hx,w:5,ms:4000,bus:LIV[l.o]}));fit(sel.size&&M?M.con.filter(m=>sel.has(m.n)).map(m=>({pts:m.pts})):shows.map(s=>s.l),ms);paint();const s=store.get('stats',{n:0,ok:0,best:0,run:0});$('stats').textContent=s.n?`Já acertaste ${s.ok} de ${s.n} linhas. Melhor partida: ${s.best} pontos. Maior sequência: ${s.run}.`:'';const d=store.get('dia',{});$('dinfo').textContent=d.k==today()?d.log.length<5?`Continuar na linha ${d.log.length+1} de 5`:`Feito: ${d.pts} pontos`:'5 linhas, iguais para todos'};
 const today=()=>{const d=new Date();return`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,0)}${String(d.getDate()).padStart(2,0)}`};
 const seg=(id,n,o,v)=>{$(id).innerHTML=o.map(([k,t])=>`<label><input type="radio" id="${n}-${k}" name="${n}" value="${k}"${k==v?' checked':''}><span>${t}</span></label>`).join('')};
 const pf=store.get('pref',{op:'t',df:'m',md:'5'});
@@ -175,8 +179,9 @@ const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(),16
 
 /* partida */
 let G=null,tick=0;
-function start(c){const[md,df,op,seed,zm]=c.split('-'),cs=zm?unmask(zm):[],r=rng(hash(c)),pool=poolOf(op,cs),dm=new Map();sel.clear();cs.forEach(n=>sel.add(n));if(cs.length)[...pool].sort((a,b)=>b.fr-a.fr||a.i-b.i).forEach((l,i,a)=>dm.set(l,i<a.length*.3?0:i<a.length*.65?1:2));const dif=l=>dm.get(l)??l.df;let plan=null;if(md=='d'){plan=[0,0,1,1,2];for(let i=4;i>0;i--){const j=r()*(i+1)|0;[plan[i],plan[j]]=[plan[j],plan[i]]}}
+function start(c,meio){const[md,df,op,seed,zm]=c.split('-'),cs=zm?unmask(zm):[],r=rng(hash(c)),pool=poolOf(op,cs),dm=new Map();sel.clear();cs.forEach(n=>sel.add(n));if(cs.length)[...pool].sort((a,b)=>b.fr-a.fr||a.i-b.i).forEach((l,i,a)=>dm.set(l,i<a.length*.3?0:i<a.length*.65?1:2));const dif=l=>dm.get(l)??l.df;let plan=null;if(md=='d'){plan=[0,0,1,1,2];for(let i=4;i>0;i--){const j=r()*(i+1)|0;[plan[i],plan[j]]=[plan[j],plan[i]]}}
 const used=new Set();G={c,md,n:md=='x'?Infinity:md=='d'?5:+md,i:-1,pts:0,run:0,miss:0,log:[],calm:$('calm').checked&&md!='d',pool,cs,dif,pick(i){const x=r();let d=plan?plan[i]:df!='m'?+df:x<.4?0:x<.8?1:2,q=pool.filter(l=>dif(l)==d&&!used.has(l));if(!q.length)q=pool.filter(l=>!used.has(l));if(!q.length){used.clear();q=pool}const l=q[r()*q.length|0];used.add(l);return l}};
+if(meio){G.day=meio.day;for(const x of meio.log){G.i++;G.pick(G.i)}if(meio.log.length)Object.assign(G,{log:meio.log,pts:meio.pts,run:meio.run})}
 view('play');round()}
 function round(){G.i++;const l=G.l=G.pick(G.i);G.hint=0;$('hl').innerHTML='';G.open=true;$('rev').hidden=true;$('ask').hidden=false;$('g').value='';$('sug').innerHTML='';G.d=G.dif(l);vale();$('hb').hidden=false;
 $('rd').textContent=G.md=='x'?`Linha ${G.i+1}, erros ${G.miss}/3`:`${G.i+1} de ${G.n}`;$('pts').textContent=G.pts+' pts';
@@ -185,7 +190,7 @@ const left=()=>Math.max(0,Math.min(30,Math.ceil((G.end-performance.now())/1000))
 function tock(){const s=left();$('clock').textContent=s;$('clock').classList.toggle('low',s<=5);if(!s)done(null)}
 const norm=s=>s.trim().toUpperCase().replace(/^TCB\s*/,'').replace(/\s/g,'');
 const same=(a,k)=>a.k==k||a.tw.includes(k);
-function done(k){if(!G.open)return;G.open=false;clearInterval(tick);const l=G.l,ok=k!=null&&same(l,k),p=ok?BASE[G.d]-G.hint*CUSTO[G.d]+(G.calm?0:left()*2):0;G.pts+=p;G.run=ok?G.run+1:0;if(!ok)G.miss++;G.log.push({l,ok,k,p});
+function done(k){if(!G.open)return;G.open=false;clearInterval(tick);const l=G.l,ok=k!=null&&same(l,k),p=ok?BASE[G.d]-desconto(G.d,G.hint)+(G.calm?0:left()*2):0;G.pts+=p;G.run=ok?G.run+1:0;if(!ok)G.miss++;G.log.push({l,ok,k,p,h:G.hint,s:G.calm?0:left()});if(G.md=='d')guarda();
 const s=store.get('stats',{n:0,ok:0,best:0,run:0});s.n++;if(ok)s.ok++;s.run=Math.max(s.run,G.run);store.set('stats',s);
 const over=G.i+1>=G.n||G.md=='x'&&G.miss>=3;G.over=over;$('ask').hidden=true;$('rev').hidden=false;$('v').className='verd '+(ok?'ok':'no');
 const w=k&&!ok?L.filter(x=>x.k==k&&G.pool.includes(x)).sort((a,b)=>(b.o==l.o)-(a.o==l.o))[0]:null;
@@ -196,22 +201,35 @@ const card=l=>{$('rn').textContent=l.k;$('rn').style.cssText=chapa(l);$('rt').te
 $('ask').onsubmit=e=>{e.preventDefault();const k=norm($('g').value);if(!k)return;if(!G.pool.some(l=>l.k==k)){$('hint').textContent=`A linha ${k} não está neste jogo. Tenta outro número.`;$('g').select();return}done(k)};
 $('g').oninput=()=>{const k=norm($('g').value),m=k?G.pool.filter(l=>l.k.startsWith(k)).sort((a,b)=>a.k.length-b.k.length).slice(0,10):[];$('sug').innerHTML=m.map(l=>`<button type="button" data-k="${esc(l.k)}">${esc(l.k)}<small>${esc(OP[l.o])}</small></button>`).join('')};
 $('sug').onclick=e=>{const b=e.target.closest('button');if(b){$('g').value=b.dataset.k;$('sug').innerHTML='';$('g').focus()}};
-function vale(){const v=BASE[G.d]-G.hint*CUSTO[G.d];$('hint').textContent=`${DF[G.d]}, vale ${v} pontos`;$('hb').hidden=G.hint>2;$('hb').textContent=`Dica ${G.hint+1} (−${CUSTO[G.d]})`}
+function vale(){const v=BASE[G.d]-desconto(G.d,G.hint);$('hint').textContent=`${DF[G.d]}, vale ${v} pontos`;$('hb').hidden=G.hint>2;$('hb').textContent=`Dica ${G.hint+1} (−${CUSTO[G.d][G.hint]})`}
 /* um algarismo do número: nunca o dos milhares na CMet nem o das centenas na Carris */
 function algarismo(l,x){const n=[...l.k].map((c,i)=>/\d/.test(c)?i:-1).filter(i=>i>=0);if(n.length<2)return'O número tem um só algarismo.';const e=n.length>2?n.slice(1):n,i=e[x%e.length];return'Número: '+[...l.k].map((c,j)=>j==i?c:'•').join('')}
 function dica(l,n,x){const[a,b]=l.tm,f=b&&x%2?[b,a]:[a,b];return n==1?`<i style="background:${l.hx}"></i>${OP[l.o]}, ${COR[l.hx]}.`:n==2?`${l.mu.length>1?'Concelhos':'Concelho'}: ${esc(l.mu.join(', '))}. ${l.km.toLocaleString('pt-PT')} km. Um terminal: ${esc(f[0])}.`:`${f[1]?'Outro terminal: '+esc(f[1])+'.':'É circular: volta ao mesmo terminal.'} ${algarismo(l,x>>>1)}`}
 $('hb').onclick=()=>{if(!G.open||G.hint>2)return;G.hint++;const l=G.l,e=document.createElement('p');e.innerHTML=dica(l,G.hint,hash(G.c+'/'+G.i));$('hl').append(e);if(G.hint==1)for(const s of shows)s.c=l.hx;vale();fit([l],400);paint();if(matchMedia('(pointer:fine)').matches)$('g').focus()};
 $('next').onclick=()=>G.over?finish():round();$('quit').onclick=()=>{clearInterval(tick);G.open=false;G.log.length?finish():view('home')};
-function finish(){clearInterval(tick);const s=store.get('stats',{});if(G.pts>(s.best||0)){s.best=G.pts;store.set('stats',s)}if(G.md=='d'&&store.get('dia',{}).k!=today()&&G.log.length==5)store.set('dia',{k:G.day,pts:G.pts,log:G.log.map(x=>[x.l.id,x.ok,x.k,x.p])});ending()}
+const guarda=()=>store.set('dia',{k:G.day,pts:G.pts,run:G.run,log:G.log.map(x=>[x.l.id,x.ok,x.k,x.p,x.h,x.s])});
+function finish(){if(G.md=='d'&&G.log.length<5){clearInterval(tick);view('home');return}clearInterval(tick);const s=store.get('stats',{});if(G.pts>(s.best||0)){s.best=G.pts;store.set('stats',s)}ending()}
 function ending(){view('end');const ok=G.log.filter(x=>x.ok).length;$('eh').textContent=G.md=='d'?'Desafio de hoje':ok==G.log.length?'Partida perfeita':'Fim da linha';$('et').textContent=G.pts+' pontos';$('ep').textContent=`${ok} certas em ${G.log.length}. Toca numa linha para a veres no mapa.`;
-$('lst').innerHTML=G.log.map((x,i)=>`<button data-i="${i}"><b style="${chapa(x.l)}">${esc(x.l.k)}</b><span>${esc(x.l.n)}</span><i class="${x.ok?'ok':'no'}">${x.ok?'+'+x.p:x.k?'disse '+esc(x.k):'sem tempo'}</i></button>`).join('');$('again').hidden=G.md=='d';$('cs').textContent=G.cs?.length?G.cs.slice(0,2).join(', ')+(G.cs.length>2?'…':''):'Copiar resultado';$('ct').hidden=true;
+$('lst').innerHTML=G.log.map((x,i)=>`<button data-i="${i}"><b style="${chapa(x.l)}">${esc(x.l.k)}</b><span>${esc(x.l.n)}</span><i class="${x.ok?'ok':'no'}">${x.ok?'+'+x.p:x.k?'disse '+esc(x.k):'sem tempo'}</i></button>`).join('');$('again').hidden=G.md=='d';$('cs').textContent=G.cs?.length?G.cs.slice(0,2).join(', ')+(G.cs.length>2?'…':''):'Copiar resultado';$('ct').hidden=true;noFim();
 shows=G.log.slice(-10).map(x=>({l:x.l,c:x.l.hx,w:5,ms:1200}));fit(G.log.slice(-10).map(x=>x.l));paint()}
 $('lst').onclick=e=>{const b=e.target.closest('button');if(b){const l=G.log[b.dataset.i].l;shows=[{l,c:l.hx,w:6,ms:900,ends:1,bus:LIV[l.o]}];fit([l]);paint()}};
 $('copy').onclick=async()=>{const g=G.log.map(x=>x.ok?'🟩':'🟥').join(''),t=`Qual é a carreira? ${G.md=='d'?`Desafio de ${G.day.slice(6)}/${G.day.slice(4,6)}`:''}\n${g} ${G.pts} pontos`+(G.md=='d'?'':`\nJoga as mesmas linhas com o código ${G.c}`)+(/^https?:/.test(location.protocol)&&self===top?'\n'+location.origin+location.pathname:'');try{await navigator.clipboard.writeText(t);$('cs').textContent='Copiado'}catch{$('ct').hidden=false;$('ct').value=t;$('ct').select();$('cs').textContent='Copia o texto em baixo'}};
 const seed=()=>Math.random().toString(36).slice(2,7),fresh=()=>`${pf.md}-${pf.df}-${pf.op}-${seed()}${sel.size?'-'+mask():''}`;
 $('f').onsubmit=e=>{e.preventDefault();for(const k of['op','df','md'])pf[k]=$('f').querySelector(`[name=${k}]:checked`).value;store.set('pref',pf);start(fresh())};$('again').onclick=()=>{const a=G.c.split('-');a[3]=seed();start(a.join('-'))};$('back').onclick=()=>view('home');
-$('daily').onclick=()=>{const k=today(),d=store.get('dia',{});if(d.k==k){const log=d.log.map(([id,ok,g,p])=>({l:L.find(l=>l.id==id),ok,k:g,p})).filter(x=>x.l);G={md:'d',day:k,pts:d.pts,log};ending();return}start('d-m-t-'+k);G.day=k};
+$('daily').onclick=()=>{const k=today(),d=store.get('dia',{}),log=d.k==k?d.log.map(([id,ok,g,p,h,s])=>({l:L.find(l=>l.id==id),ok,k:g,p,h,s})).filter(x=>x.l):[];if(log.length>=5){G={md:'d',day:k,pts:d.pts,log};ending();return}start('d-m-t-'+k,{day:k,log,pts:d.pts||0,run:d.run||0})};
 $('fc').onsubmit=e=>{e.preventDefault();const c=$('code').value.trim();if(!L.length)return;if(!/^(5|10|x)-[m012]-(t|CM|CA|MC|TC)-[a-z0-9]{1,8}(-[a-z0-9]{1,5})?$/.test(c)||!poolOf(c.split('-')[2],unmask(c.split('-')[4]||'')).length){$('msg').textContent='Esse código não está completo. Copia-o tal como o recebeste.';return}$('msg').textContent='';start(c)};
+
+/* classificação do dia (só no site alojado, onde o servidor está indicado) */
+const API=document.querySelector('meta[name=api]')?.content;
+const eu=()=>{let i=store.get('id',null);if(!i){i=crypto.randomUUID();store.set('id',i)}return i};
+const pede=(r,b)=>fetch(API+r,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:eu(),...b}),signal:AbortSignal.timeout(12000)}).then(async r=>{const j=await r.json();if(!r.ok)throw j.erro;return j}).catch(e=>{throw typeof e=='string'?e:'Não foi possível chegar à classificação. Tenta daqui a pouco.'});
+const linhaR=(p,r,m)=>`<li${m?' class="eu"':''}><b>${p}</b><span>${esc(r.nome)}</span><small>${r.dicas==1?'1 dica':r.dicas+' dicas'}</small><b>${r.pts}</b></li>`;
+const tab=d=>d.total?`<ol>${d.top.map((r,i)=>linhaR(i+1,r,r.eu)).join('')}${d.eu&&d.eu.pos>10?linhaR(d.eu.pos,d.eu,1):''}</ol><p>${d.total==1?'1 jogador hoje':d.total+' jogadores hoje'}. Em caso de empate, fica à frente quem pediu menos dicas.</p>`:'<p style="margin:0">Ainda ninguém entrou na tabela de hoje.</p>';
+async function noFim(){const b=$('er');b.hidden=!API||G.md!='d';if(b.hidden)return;const dia=G.day,log=G.log,ok=log.length==5&&log.every(x=>x.h!=null);b.innerHTML='<p style="margin:0">A carregar a classificação…</p>';let d;try{d=await pede('/ver',{dia})}catch(e){b.innerHTML=`<p style="margin:0">${esc(e)}</p>`;return}if($('end').hidden||G.day!=dia)return;
+if(d.eu||!ok){b.innerHTML=`<h3>${d.eu?`Estás em ${d.eu.pos}.º lugar`:'Classificação de hoje'}</h3>`+tab(d);return}
+b.innerHTML=`<h3>Classificação de hoje</h3><form id="fn"><label for="nome">Escolhe uma alcunha para entrares na tabela</label><div class="row"><input id="nome" maxlength="16" autocomplete="nickname" value="${esc(store.get('nome',''))}"><button>Entrar</button></div><p id="nm" role="status">A alcunha fica visível para todos. Não uses o teu nome completo.</p></form>`+tab(d);
+$('fn').onsubmit=async e=>{e.preventDefault();const n=$('nome').value.trim(),bt=$('fn').querySelector('button');if(!n){$('nome').focus();return}bt.disabled=true;$('nm').textContent='A enviar…';try{const d=await pede('/entrar',{dia,nome:n,res:log.map(x=>({l:x.l.id,k:x.k,h:x.h,s:x.s}))});store.set('nome',n);b.innerHTML=`<h3>Estás em ${d.eu.pos}.º lugar</h3>`+tab(d)}catch(e){$('nm').textContent=e;bt.disabled=false}}}
+if(API){$('rk').hidden=false;$('rk').onclick=async()=>{view('rank');const b=$('rr');b.innerHTML='<p style="margin:0">A carregar a classificação…</p>';try{const d=await pede('/ver',{dia:today()});b.innerHTML=(d.eu?`<h3>Estás em ${d.eu.pos}.º lugar</h3>`:'')+tab(d)+(d.eu?'':'<p>Para entrares, joga o desafio de hoje.</p>')}catch(e){b.innerHTML=`<p style="margin:0">${esc(e)}</p>`}};$('rb').onclick=()=>view('home')}
 
 /* explorar */
 const flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
