@@ -116,7 +116,7 @@ function tile(z,x,y){const k=z+'/'+x+'/'+y;let t=tiles.get(k);if(!t){t=new Image
 function drawTiles(c){const z=Math.max(7,Math.min(18,Math.round(Math.log2(CW*V.s/256)+.15))),n=2**z,u=CW/n,x0=-CW/2-OX,y0=-CW/2-OY,a=(V.x-W/2/V.s-x0)/u|0,b=(V.y-H/2/V.s-y0)/u|0,e=(V.x+W/2/V.s-x0)/u|0,f=(V.y+H/2/V.s-y0)/u|0;c.setTransform(D,0,0,D,0,0);let miss=0;
 const put=(t,x,y,k)=>{const[p,q]=P([x0+x*u*k,y0+y*u*k]),[r,s]=P([x0+(x+1)*u*k,y0+(y+1)*u*k]);const X=Math.round(p*D)/D,Y=Math.round(q*D)/D;c.drawImage(t,X,Y,Math.round(r*D)/D-X,Math.round(s*D)/D-Y)};
 for(let x=a;x<=e;x++)for(let y=b;y<=f;y++){const t=anim?tiles.get(z+'/'+x+'/'+y):tile(z,x,y);if(t?.ok)put(t,x,y,1);else{miss++;for(let j=1;j<5;j++){const o=tiles.get((z-j)+'/'+(x>>j)+'/'+(y>>j));if(o?.ok){const[p,q]=P([x0+x*u,y0+y*u]),w=u*V.s,m=256/2**j;c.drawImage(o,(x&2**j-1)*m,(y&2**j-1)*m,m,m,p,q,w+.5,w+.5);break}}}}
-if(dark){c.fillStyle='rgba(16,20,28,.58)';c.fillRect(0,0,W,H)}return miss}
+if(dark){c.fillStyle='rgba(16,20,28,.28)';c.fillRect(0,0,W,H)}return miss}
 function drawSel(c){if(!sel.size||!M)return;T(c);c.fillStyle=col.out;c.globalAlpha=.62;for(const m of M.con)if(!sel.has(m.n))c.fill(m.p);c.globalAlpha=1;c.strokeStyle=col.lab;c.lineWidth=2.5/V.s;for(const m of M.con)if(sel.has(m.n))c.stroke(m.p)}
 function drawBase(){const c=bx;c.setTransform(D,0,0,D,0,0);c.fillStyle=col.water;c.fillRect(0,0,W,H);if(!M)return;T(c);const px=1/V.s;c.lineJoin=c.lineCap='round';
 c.fillStyle=col.out;c.fill(M.land,'evenodd');c.fillStyle=col.land;c.fill(M.aml,'evenodd');

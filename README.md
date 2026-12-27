@@ -2,6 +2,8 @@
 
 Jogo de adivinhar linhas de autocarro da Área Metropolitana de Lisboa pelo percurso.
 
+Joga em https://mateusjdomingos.github.io/qual-e-a-carreira/
+
 É um site estático, sem servidor nem compilação.
 
 - `index.html`: o jogo
