@@ -1,40 +1,86 @@
 # Qual é a carreira?
 
-Jogo de adivinhar linhas de autocarro da Área Metropolitana de Lisboa pelo percurso.
+Um jogo para quem anda de autocarro na Área Metropolitana de Lisboa. Um percurso real desenha-se no mapa, sem número nem nome, e tens 30 segundos para dizer que linha é.
 
-Joga em https://mateusjdomingos.github.io/qual-e-a-carreira/
+**[Jogar agora](https://mateusjdomingos.github.io/qual-e-a-carreira/)**, no computador ou no telemóvel, sem instalar nada nem criar conta.
 
-O jogo é um site estático, sem compilação. Só a classificação do dia usa um servidor.
+Inspirado no [BusGuessr](https://busguessr.com/), que faz o mesmo com Londres e Singapura.
 
-- `index.html`: o jogo
-- `linhas.json`: percursos, concelhos e frequência de cada linha
-- `mapa.json`: mapa simples, limites dos concelhos e nomes dos lugares
-- `diario.json`: resumo das linhas, usado pelo servidor para refazer o sorteio do dia
-- `servidor/worker.js`: classificação do desafio diário (Cloudflare Worker com uma base de dados D1 ligada como `DB`)
-- `auditoria.csv`: verificação de cada traçado contra as paragens oficiais
+## O que inclui
 
-## Pôr online com o GitHub Pages
+São 828 linhas de quatro operadores:
 
-1. Coloca estes ficheiros na raiz de um repositório público.
-2. Em **Settings > Pages**, escolhe **Deploy from a branch**, ramo `main`, pasta `/ (root)`.
-3. Em **Custom domain**, escreve o teu domínio e grava.
-4. No fornecedor do domínio, cria um registo CNAME do subdomínio (por exemplo `jogo`) para `<utilizador>.github.io`.
-5. Quando o GitHub validar o domínio, ativa **Enforce HTTPS**.
+| Operador | Linhas |
+|---|---|
+| Carris Metropolitana | 652 |
+| Carris | 110 |
+| MobiCascais | 46 |
+| TCB (Barreiro) | 20 |
 
-## Testar no computador
+- **Desafio diário:** cinco linhas, iguais para toda a gente, com classificação do dia.
+- **Partidas livres:** 5 linhas, 10 linhas ou sem fim, que acaba ao terceiro erro.
+- **Filtros:** por operador, por dificuldade e por concelho. Os concelhos também se escolhem tocando no mapa.
+- **Desafios a amigos:** cada partida livre tem um código que permite a outra pessoa jogar as mesmas linhas.
+- **Explorar:** uma lista pesquisável com o percurso de todas as linhas.
 
-`python3 -m http.server` nesta pasta e abre `http://localhost:8000`.
+## Como se pontua
 
-## Mapa
+Há um só palpite por linha. Uma resposta certa vale os pontos da dificuldade, mais 2 por cada segundo que sobrar.
 
-O mapa usa os mosaicos de tile.openstreetmap.org, sujeitos à [política de utilização](https://operations.osmfoundation.org/policies/tiles/). A atribuição ao OpenStreetMap tem de ficar visível. Para usar só o mapa simples, apaga a linha `<meta name="mapa" content="osm">`.
+| | Fácil | Média | Difícil |
+|---|---|---|---|
+| Resposta certa | 100 | 150 | 250 |
+| 1.ª dica: cor da linha e operador | −15 | −20 | −30 |
+| 2.ª dica: concelhos, comprimento e um terminal | −25 | −35 | −50 |
+| 3.ª dica: outro terminal e um algarismo do número | −35 | −50 | −70 |
 
-## Dados
+A dificuldade depende da frequência: as linhas com mais viagens por dia são as mais fáceis. Há duas exceções na Carris: os elétricos contam sempre como fáceis e as carreiras de bairro como difíceis.
 
-Recolhidos a 26 de dezembro de 2026. Carris Metropolitana (CC BY 4.0), Carris, TML (MobiCascais e TCB) e CAOP da Direção-Geral do Território. Projeto independente, sem ligação aos operadores.
+### Linhas parecidas
 
-## Classificação
+Muitas linhas partilham quase todo o percurso, por isso uma resposta próxima também pontua:
 
-O endereço do servidor está em `<meta name="api">`, no `index.html`. Sem essa linha, o jogo funciona sem classificação. Se mudares de domínio, acrescenta-o a `ORIGENS` em `servidor/worker.js` e publica o Worker outra vez. Se mudares `linhas.json`, atualiza também o `diario.json`.
+| Percurso em comum | Pontos |
+|---|---|
+| 95% ou mais | todos |
+| 85% a 94% | 75% |
+| 70% a 84% | 50% |
 
-Para apagar um resultado, na consola da base de dados D1: `DELETE FROM resultados WHERE dia='AAAAMMDD' AND nome='alcunha';`
+## Como funciona
+
+O jogo é uma página única em HTML e JavaScript, sem bibliotecas externas. O mapa, os percursos e os autocarros são desenhados num canvas, sobre o OpenStreetMap ou sobre um mapa simples incluído no projeto.
+
+O desafio diário é sorteado a partir da data, e é por isso que toda a gente recebe as mesmas linhas. A classificação usa um pequeno servidor no Cloudflare, que repete o sorteio e calcula os pontos a partir das respostas, em vez de confiar no total enviado pelo navegador.
+
+| Ficheiro | O que contém |
+|---|---|
+| `index.html` | O jogo |
+| `linhas.json` | Percurso, cor, concelhos, terminais e frequência de cada linha |
+| `mapa.json` | O mapa simples e os limites dos concelhos |
+| `diario.json` | Resumo das linhas, usado pelo servidor |
+| `servidor/` | O código da classificação |
+| `auditoria.csv` | Verificação de cada percurso contra as paragens oficiais |
+
+## De onde vêm os dados
+
+Os dados foram recolhidos a 26 de dezembro de 2026 e não se atualizam sozinhos.
+
+- **Carris Metropolitana:** [API e horários oficiais](https://github.com/carrismetropolitana/api), com licença CC BY 4.0.
+- **Carris:** horários publicados pela própria empresa.
+- **MobiCascais e TCB:** através da TML, Transportes Metropolitanos de Lisboa.
+- **Limites dos concelhos:** Carta Administrativa Oficial de Portugal, da Direção-Geral do Território.
+- **Mapa de fundo:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) e quem para ele contribui.
+
+De cada linha mostra-se a variante com mais viagens, num só sentido. Ficam de fora as linhas com muito poucas viagens por ano, como várias escolares. O metro, os comboios, os barcos e o Metro Sul do Tejo não estão incluídos.
+
+## Privacidade
+
+O jogo não pede registo nem email. As estatísticas ficam guardadas no navegador de cada pessoa. Quem quiser entrar na classificação escolhe uma alcunha, que fica visível para todos com os pontos do dia.
+
+## Encontraste um erro?
+
+Se um percurso estiver errado ou desatualizado, [abre um issue](https://github.com/mateusjdomingos/qual-e-a-carreira/issues) com o número da linha e o que está mal.
+
+---
+
+Projeto pessoal e independente, sem ligação à Carris, à Carris Metropolitana, à MobiCascais, aos TCB ou à TML.
