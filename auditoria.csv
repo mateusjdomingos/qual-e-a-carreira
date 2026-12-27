@@ -1,0 +1,829 @@
+﻿Operador;Linha;Percurso;Concelhos;Paragens oficiais;Paragens no traçado, por ordem;Maior distância a uma paragem (m);Traçado corrigido nesta versão
+Carris Metropolitana;1001;Alfragide (Estr Seminario) - Reboleira (Estação);Amadora;23;23;13;não
+Carris Metropolitana;1002;Reboleira (Estação) | Circular via Alfragide (Centro comercial ) e Amadora (Estação Sul);Amadora;40;40;13;não
+Carris Metropolitana;1003;Amadora (Estação Norte) - Amadora Este (Metro);Amadora;25;25;10;não
+Carris Metropolitana;1004;Amadora (Estação Norte) | Circular via Moinhos da Funcheira;Amadora;37;37;14;não
+Carris Metropolitana;1005;Amadora (Estação Norte) - UBBO;Amadora;13;13;9;não
+Carris Metropolitana;1006;Amadora (Estação Norte) - UBBO | Noturna;Amadora;41;41;14;sim
+Carris Metropolitana;1008;Amadora Este (Metro) | Circular;Amadora;18;18;12;não
+Carris Metropolitana;1009;Amadora (Hospital) | Circular Via Mina e Venteira;Amadora, Sintra;46;46;12;não
+Carris Metropolitana;1010;Alfornelos (Metro) - Casal da Mira;Amadora;22;22;11;não
+Carris Metropolitana;1011;Brandoa (Largo) - Reboleira (Metro) | Circular;Amadora;35;35;10;não
+Carris Metropolitana;1012;Alfornelos Metro | Circular via Brandoa;Amadora;35;35;9;não
+Carris Metropolitana;1013;Reboleira (Estação) - Urbanização Sky City via Casas do Lago;Amadora;17;17;11;sim
+Carris Metropolitana;1014;Amadora (Cemitério) - Vila Chã via Casas do Lago;Amadora;32;32;13;não
+Carris Metropolitana;1015;Reboleira (Estação) | Circular via Damaia;Amadora;33;33;13;não
+Carris Metropolitana;1101;Alfragide (Centro Comercial) - Algés (Estação);Oeiras;43;43;13;sim
+Carris Metropolitana;1103;Algés (Estação) - Queijas (PSP);Oeiras;37;37;13;não
+Carris Metropolitana;1104;Algés | Circular via Centro Histórico;Oeiras;30;30;11;não
+Carris Metropolitana;1105;Algés (Estação) - Queluz Baixo (Centro Comercial);Oeiras;40;40;14;não
+Carris Metropolitana;1106;Algés (Estação) - Queijas (PSP);Oeiras;21;21;10;sim
+Carris Metropolitana;1107;Algés (Estação) - Queluz Baixo via Queijas;Oeiras;47;47;12;sim
+Carris Metropolitana;1108;Algés - Carnaxide (Parque Suécia) via WTC;Oeiras;13;13;14;não
+Carris Metropolitana;1109;Carnaxide | Circular via Outurela;Oeiras;46;46;15;não
+Carris Metropolitana;1110;Carnaxide | Circular via Queijas;Oeiras;58;58;13;não
+Carris Metropolitana;1111;Massamá-Barcarena (Estação Sul) - Barcarena (Fábrica Pólvora);Oeiras;55;55;12;sim
+Carris Metropolitana;1113;Algés (Estação) | Circular via Cruz Quebrada e Linda-a-Velha;Oeiras;39;39;11;não
+Carris Metropolitana;1114;Algés (Estação) | Circular via Linda-a-Velha e Miraflores;Oeiras;41;41;14;não
+Carris Metropolitana;1115;Caxias (Ped Italiana) - Paço de Arcos (Estação Norte);Oeiras;27;27;11;sim
+Carris Metropolitana;1117;Caxias (Qta Moura) - Lage (Centro);Oeiras;43;43;12;não
+Carris Metropolitana;1119;Leceia (Rotunda) - Paço De Arcos (Estação Norte);Oeiras;12;12;12;não
+Carris Metropolitana;1120;Oeiras (Estação Norte) - Paço De Arcos (Estação Norte);Oeiras;23;23;9;não
+Carris Metropolitana;1121;Oeiras | Circular via Piscina Oceânica;Oeiras;70;70;15;não
+Carris Metropolitana;1122;Bº Joaquim Matias - Caxias (Ped Italiana);Oeiras;57;57;10;sim
+Carris Metropolitana;1123;Paço De Arcos (Estação Norte) - Porto Salvo (Lagoas Park);Oeiras;17;17;10;não
+Carris Metropolitana;1124;Paço de Arcos | Circular;Oeiras;11;11;13;não
+Carris Metropolitana;1125;Porto Salvo | Circular via Leião e Lage;Oeiras;66;66;12;não
+Carris Metropolitana;1201;Terrugem (Escola) | Circular;Sintra;51;51;10;não
+Carris Metropolitana;1203;Escola Secundária Mem Martins | Circular via Mem Martins (Estação);Sintra;59;59;10;não
+Carris Metropolitana;1204;Alto do Forte (Alegro Sintra) | Circular;Sintra;34;34;12;não
+Carris Metropolitana;1205;Escola Secundária Mem Martins | Circular via Algueirão (Estação);Sintra;62;62;13;não
+Carris Metropolitana;1206;Algueirão (Estação) - Portela de Sintra (Estação Norte) via Hospital;Sintra;23;23;12;sim
+Carris Metropolitana;1208;Almargem Bispo (Cemitério) - Portela de Sintra (Estação Norte);Sintra;55;55;12;não
+Carris Metropolitana;1209;Bairro da Felosa - Mira Sintra (Mercado);Sintra;45;45;11;sim
+Carris Metropolitana;1210;Bairro Fitares - Mem Martins (Esc Secundária);Sintra;44;44;16;não
+Carris Metropolitana;1211;Belas (Samaritana) - Agualva-Cacém (Estação);Sintra;20;20;9;não
+Carris Metropolitana;1212;Venda Seca - Queluz (Estação);Sintra;19;19;12;não
+Carris Metropolitana;1213;Bº Joaquim Fontes (Centro Comercial) - Agualva-Cacém (Estação);Sintra;25;25;11;não
+Carris Metropolitana;1215;Agualva-Cacém (Estação) | Circular via Encosta S. Marcos;Sintra;37;37;11;não
+Carris Metropolitana;1216;Tercena (Estação) | Circular via São Marcos Taguspark (Novo Banco) e Casal do Cotão;Sintra, Oeiras;38;38;11;não
+Carris Metropolitana;1217;Agualva-Cacém (Estação) - Massamá (Urbanização Norte);Sintra;17;17;9;não
+Carris Metropolitana;1218;Agualva-Cacém (Estação) - Mira Sintra (Mercado) via Av Bomb Vol;Sintra;16;16;12;não
+Carris Metropolitana;1219;Agualva-Cacém (Estação) - Mira Sintra (Mercado) via Av Santa Maria;Sintra;17;17;11;não
+Carris Metropolitana;1220;Agualva-Cacém (Estação) | Circular via S. Marcos (Largo);Sintra;38;38;10;não
+Carris Metropolitana;1221;Agualva-Cacém (Estação) | Circular via Lopas;Sintra;13;13;10;não
+Carris Metropolitana;1222;Agualva-Cacém (Estação) | Circular via Bairro Joaquim Fontes;Sintra;17;17;8;não
+Carris Metropolitana;1223;Agualva-Cacém (Estação) - Portela Sintra (Estação Sul);Sintra;61;61;12;não
+Carris Metropolitana;1224;Belas Clube Campo - Monte Abraão (Estação) via Carregueira (Estabelecimento Prisional);Sintra;25;25;12;não
+Carris Metropolitana;1225;Agualva-Cacém (Estação) | Circular Via Enc. S. Marcos Univ Católica e Bela Vista;Sintra, Oeiras;40;40;11;não
+Carris Metropolitana;1226;Massamá (Casal Olival) - Queluz - Belas (Estação);Sintra;32;32;12;não
+Carris Metropolitana;1228;Massamá-Barcarena (Estação Norte) | Circular via Belas;Sintra;44;44;11;não
+Carris Metropolitana;1229;Massamá-Barcarena (Estação Norte) | Circular via Quinta das Flores;Sintra;60;60;13;não
+Carris Metropolitana;1230;Monte Abraão (Estação) | Circular;Sintra;55;55;14;sim
+Carris Metropolitana;1231;Mem Martins (Esc. Ferreira Castro) - Coutinho Afonso;Sintra;45;45;14;não
+Carris Metropolitana;1232;Rio de Mouro (Estação Sul) | Circular via Mem Martins;Sintra;70;70;12;não
+Carris Metropolitana;1233;Agualva-Cacém (Estação) | Circular via Bela Vista Univ Católica e Enc. S. Marcos;Sintra, Oeiras;41;41;10;não
+Carris Metropolitana;1234;Portela de Sintra (Estação Sul) - Mira Sintra (Junta Freguesia);Sintra;84;84;11;sim
+Carris Metropolitana;1235;Covas Ferro - Mercês (Estação Norte);Sintra;47;47;12;não
+Carris Metropolitana;1236;Alto do Forte (Alegro Sintra) - Queluz - Belas (Estação);Sintra;28;28;11;não
+Carris Metropolitana;1240;Negrais (Soc Recreativa) - Portela Sintra (Estação Norte);Sintra;48;48;13;sim
+Carris Metropolitana;1241;Almoçageme (Mercado) - Hospital de Sintra;Sintra;37;37;12;não
+Carris Metropolitana;1242;Casais Cabrela (Largo) - Almoçageme (Mercado);Sintra;66;66;13;não
+Carris Metropolitana;1244;Casal de Cambra (Escola) - Portela de Sintra (Estação Norte) via Hospital;Sintra;56;56;12;não
+Carris Metropolitana;1245;Catribana (Largo) - Portela Sintra (Estação Norte);Sintra;51;51;11;não
+Carris Metropolitana;1247;Fontanelas - Portela de Sintra (Estação) via Janas;Sintra;52;52;8;não
+Carris Metropolitana;1248;Portela Sintra (Estação Norte) - Praia Maçãs (Mercado);Sintra;51;51;13;não
+Carris Metropolitana;1249;Portela Sintra (Estação Norte) - Magoito (Praia);Sintra;47;47;11;não
+Carris Metropolitana;1250;Portela Sintra (Estação Norte) - Praia Grande;Sintra;53;53;12;sim
+Carris Metropolitana;1251;Portela de Sintra (Estação Sul) - Rio De Mouro (Estação Sul);Sintra;68;68;13;não
+Carris Metropolitana;1252;Portela Sintra (Estação Sul) | Circular via Ranholas;Sintra;31;31;12;não
+Carris Metropolitana;1253;Sintra (Estação) via Cabo da Roca | Circular;Sintra;68;68;13;não
+Carris Metropolitana;1254;Portela Sintra (Estação Norte) - Magoito (Praia);Sintra;71;71;11;não
+Carris Metropolitana;1255;Rebanque - Portela Sintra (Estação Norte);Sintra;58;58;14;sim
+Carris Metropolitana;1501;Reboleira (Estação) | Circular via Alfragide (Zona Industrial e Centro comercial);Amadora, Oeiras;31;31;19;não
+Carris Metropolitana;1502;Algés (Estação) - Amadora (Estação Sul) via Linda-a-Velha;Oeiras, Amadora;37;37;13;não
+Carris Metropolitana;1503;Algés (Estação) - Bº Zambujal via Miraflores;Oeiras, Amadora;45;45;14;sim
+Carris Metropolitana;1504;Algés (Estação) - Bº Zambujal;Oeiras, Amadora;53;53;11;não
+Carris Metropolitana;1506;Amadora (Hospital) via | Circular Alfragide e Damaia;Amadora;21;21;11;não
+Carris Metropolitana;1507;Caxias (Estação) - Reboleira (Metro);Oeiras, Amadora;49;49;11;não
+Carris Metropolitana;1508;Almargem Bispo (Centro Saúde) - Amadora Este (Metro);Sintra, Amadora;51;51;11;não
+Carris Metropolitana;1509;Amadora (Hospital) - Casal de Cambra (C. Saúde);Amadora, Sintra;35;35;10;não
+Carris Metropolitana;1510;Amadora (Hospital) - Damaia De Baixo (Pavilhão Desportivo);Amadora, Sintra;38;38;13;não
+Carris Metropolitana;1511;Monte Abraão (Estação) via Cemitério e Amadora (Hospital) | Circular;Sintra, Amadora;10;10;11;sim
+Carris Metropolitana;1512;Amadora (Hospital) - Montelavar (Largo);Sintra, Amadora;72;72;14;sim
+Carris Metropolitana;1513;Amadora (Hospital) | Circular;Sintra, Amadora;35;35;12;não
+Carris Metropolitana;1514;Amadora (Hospital) | Circular via Alfornelos;Amadora, Sintra;35;35;10;não
+Carris Metropolitana;1515;Amadora Este (Metro) - Casal de Cambra via Queluz-Belas (Estação);Amadora, Sintra;35;35;12;não
+Carris Metropolitana;1516;Casal Cambra (Igreja) - Monte Abraão (Estação);Sintra, Amadora;37;37;12;não
+Carris Metropolitana;1517;Casal de Cambra (C Rebentão) - Reboleira (Metro);Amadora, Sintra;41;41;9;não
+Carris Metropolitana;1518;Monte Abraão - Reboleira (Metro);Sintra, Amadora;29;29;16;não
+Carris Metropolitana;1519;Queluz (Palácio) - Serra Silveira;Sintra, Amadora;15;15;13;não
+Carris Metropolitana;1520;Algés (Estação) - Agualva-Cacém (Estação);Oeiras, Sintra;63;63;11;sim
+Carris Metropolitana;1521;Algés (Estação) - Agualva-Cacém (Estação) via A5;Oeiras, Sintra;31;31;14;não
+Carris Metropolitana;1522;Algés (Estação) - Monte Abraão (Estação);Oeiras, Sintra;42;42;14;não
+Carris Metropolitana;1523;Agualva-Cacém (Estação) - Oeiras (Estação);Oeiras, Sintra;37;37;13;não
+Carris Metropolitana;1524;Tercena (Estação) | Circular via Casal do Cotão – Taguspark;Sintra, Oeiras;44;44;15;não
+Carris Metropolitana;1525;Caxias (Estação) - Monte Abraão (Estação);Oeiras, Sintra;30;30;10;sim
+Carris Metropolitana;1527;Cruz Quebrada (Estação) - Queluz (Estação);Oeiras, Sintra;39;39;10;não
+Carris Metropolitana;1528;Linda-a-Velha (Esc Secundária) - Queluz - Belas (Estação);Oeiras, Sintra;51;51;11;não
+Carris Metropolitana;1529;Oeiras (Estação Norte) - Barcarena (Fábrica da Pólvora) via Taguspark (Novo Banco);Oeiras, Sintra;44;44;12;não
+Carris Metropolitana;1530;Oeiras (Estação Norte) - Queluz (4 Caminhos);Oeiras, Sintra;33;33;14;não
+Carris Metropolitana;1531;Paço De Arcos (Estação Norte) - São Marcos (Rotunda);Oeiras, Sintra;27;27;12;sim
+Carris Metropolitana;1601;Amadora Este (Metro) - Carcavelos (Praia) via Rotunda C. Comercial;Oeiras, Amadora, Sintra, Cascais;62;62;11;sim
+Carris Metropolitana;1603;Amadora (Estação Norte) - Caneças (Largo Vieira Caldas);Sintra, Amadora, Odivelas;46;46;11;não
+Carris Metropolitana;1604;Carcavelos (Estação) | Circular via Oeiras Parque;Oeiras, Cascais;46;46;12;não
+Carris Metropolitana;1605;Carnaxide (Av. João Paulo II) - Carcavelos (Nova SBE) via A5;Oeiras, Cascais;44;44;13;não
+Carris Metropolitana;1606;Carnaxide (Av. João Paulo II) - Carcavelos (Nova SBE) via Terrugem;Oeiras, Cascais;61;61;13;não
+Carris Metropolitana;1607;Oeiras Parque - Parede (Terminal);Cascais, Oeiras;40;40;15;sim
+Carris Metropolitana;1608;Oeiras (Estação Norte) - Taguspark (Rotunda Sef);Cascais, Oeiras;51;51;15;não
+Carris Metropolitana;1610;Paço De Arcos (Estação Norte) - Talaíde (Campo Futebol);Oeiras, Cascais;20;20;12;sim
+Carris Metropolitana;1611;Paço de Arcos (Estação Norte) - Talaíde (Campo Futebol) via Vila Fria;Oeiras, Cascais;27;27;10;não
+Carris Metropolitana;1612;Agualva-Cacém (Estação) - Carcavelos (Estação) via Taguspark (Novo Banco);Oeiras, Sintra, Cascais;16;16;13;não
+Carris Metropolitana;1613;Agualva-Cacém (Estação) - Oeiras (Estação Sul) via Trajouce;Cascais, Sintra, Oeiras;65;65;13;sim
+Carris Metropolitana;1614;Carcavelos (Estação) - Portela Sintra (Estação Sul) via Abóboda;Sintra, Cascais, Oeiras;77;77;12;sim
+Carris Metropolitana;1615;Carcavelos (Estação) - Rio de Mouro (Estação Sul) via Abóboda;Sintra, Cascais, Oeiras;86;86;13;não
+Carris Metropolitana;1616;Paço de Arcos (Estação Norte) - Taguspark (Rotunda SEF) via Bº Navegadores;Oeiras, Sintra, Cascais;35;35;12;sim
+Carris Metropolitana;1617;Paço De Arcos (Estação Norte) - Talaíde (Igreja);Oeiras, Sintra, Cascais;34;34;15;não
+Carris Metropolitana;1618;Carcavelos (Estação) - Portela Sintra (Estação Sul);Sintra, Cascais, Oeiras;61;61;15;não
+Carris Metropolitana;1619;Carcavelos (Estação) - Rio de Mouro (Estação Sul);Sintra, Cascais, Oeiras;74;74;13;não
+Carris Metropolitana;1620;Cascais (Terminal) - Portela Sintra (Estação Sul);Sintra, Cascais;29;29;13;não
+Carris Metropolitana;1621;Cascais (Terminal) - Portela de Sintra (Estação Sul) | via CascaiShopping (Terminal);Cascais, Sintra;3;3;9;não
+Carris Metropolitana;1622;Agualva-Cacém (Estação) - Carcavelos (Estação) via Trajouce;Sintra, Cascais;42;42;10;não
+Carris Metropolitana;1623;Cascais (Terminal) - Portela Sintra (Estação Sul) via Alvide;Cascais, Sintra;45;45;11;não
+Carris Metropolitana;1624;Cascais (Terminal) - Portela Sintra (Estação Norte) via Cabo Roca;Sintra, Cascais;76;76;13;sim
+Carris Metropolitana;1625;Cascais (Terminal) - Rio De Mouro (Estação Sul) via Rua das Fisgas;Sintra, Cascais;78;78;11;sim
+Carris Metropolitana;1626;CascaiShopping (Terminal) - Portela Sintra (Estação Sul);Sintra, Cascais;33;33;13;não
+Carris Metropolitana;1627;CascaiShopping (Terminal) - Rio De Mouro (Estação Sul);Sintra, Cascais;67;67;13;não
+Carris Metropolitana;1628;Estoril (Estação) - Rio De Mouro (Estação Sul) via Amoreira;Sintra, Cascais;83;83;11;sim
+Carris Metropolitana;1629;Estoril (Estação) - Portela Sintra (Estação Sul);Sintra, Cascais;31;31;13;não
+Carris Metropolitana;1630;Estoril (Estação) - Portela Sintra (Estação Sul) via Monte Estoril;Cascais, Sintra;55;55;13;não
+Carris Metropolitana;1631;Estoril (Estação) - Rio De Mouro (Estação Sul);Sintra, Cascais;62;62;13;não
+Carris Metropolitana;1632;Carvalhal (Largo) - Portela Sintra (Estação Norte);Sintra, Mafra;59;59;10;não
+Carris Metropolitana;1633;Ericeira (Terminal) - Portela de Sintra (Estação Norte);Sintra, Mafra;57;57;12;não
+Carris Metropolitana;1634;Fonte Da Aranha - Montelavar (Largo);Sintra;54;54;12;sim
+Carris Metropolitana;1635;Almargem Bispo (Largo) - Caneças (Largo Vieira Caldas);Sintra, Odivelas;22;22;11;não
+Carris Metropolitana;1636;D Maria (Igreja) - Vale Nogueira;Odivelas, Sintra;21;21;19;sim
+Carris Metropolitana;1637;Casal Cambra - Vale Lobos (Largo);Sintra, Odivelas;32;32;12;sim
+Carris Metropolitana;1638;Oeiras (Estação Norte) - Parede (Terminal);Cascais, Oeiras;67;67;15;sim
+Carris Metropolitana;1639;Cascais (Terminal) - Rio De Mouro (Estação Sul);Sintra, Cascais;62;62;13;não
+Carris Metropolitana;1701;Algés (Estação) - Colégio Militar (Metro);Oeiras, Lisboa, Amadora;18;18;14;não
+Carris Metropolitana;1702;Agualva-Cacém (Estação) - Pontinha (Metro) via UBBO;Sintra, Amadora, Odivelas, Lisboa;34;34;14;não
+Carris Metropolitana;1703;Amadora (Estação Norte) - Pontinha (Metro);Amadora, Lisboa;26;26;9;não
+Carris Metropolitana;1704;Marquês Pombal (Metro) - Amadora (Hospital);Amadora, Lisboa;53;53;15;não
+Carris Metropolitana;1706;Colégio Militar (Metro) - UBBO via Brandoa;Amadora, Lisboa;21;21;10;não
+Carris Metropolitana;1707;Colégio Militar (Metro) – Casal Mira (UBBO) via Amadora Este (Metro);Amadora, Lisboa;42;42;12;não
+Carris Metropolitana;1708;Casal Mira (Centro Comercial) | Circular;Amadora, Lisboa;38;38;11;não
+Carris Metropolitana;1709;Caneças (Largo Jardim) - Colégio Militar (Metro);Odivelas, Amadora, Sintra, Lisboa;25;25;10;não
+Carris Metropolitana;1710;Caneças (Qtª São Carlos) - Pontinha (Metro);Amadora, Sintra, Odivelas, Lisboa;21;21;10;não
+Carris Metropolitana;1711;Caneças (Esc. Secundária) - Pontinha (Metro);Sintra, Amadora, Odivelas, Lisboa;32;32;11;não
+Carris Metropolitana;1712;Algés (Estação) - Amadora (Estação Sul);Amadora, Lisboa, Oeiras;23;23;13;não
+Carris Metropolitana;1713;Algés (Estação) - Amadora Este (Metro);Amadora, Oeiras, Lisboa;45;45;14;não
+Carris Metropolitana;1714;Amadora (Estação Sul) - Belém (Estação);Lisboa, Amadora, Oeiras;19;19;17;não
+Carris Metropolitana;1715;Belém (Estação) - Mira Sintra (Mercado);Sintra, Lisboa, Amadora, Oeiras;54;54;12;não
+Carris Metropolitana;1716;Idanha (Urb Campinas) - Marquês Pombal (Metro);Sintra, Amadora, Lisboa, Oeiras;40;40;17;não
+Carris Metropolitana;1717;Colégio Militar (Metro) -Massamá-Barcarena (Estação Sul) via Amadora Este (Metro);Oeiras, Amadora, Sintra, Lisboa;41;41;12;não
+Carris Metropolitana;1718;Grajal - Belém (Estação);Amadora, Sintra, Lisboa;65;65;12;não
+Carris Metropolitana;1719;Casal de Cambra - Colégio Militar (Metro);Amadora, Sintra, Lisboa;23;23;13;não
+Carris Metropolitana;1720;Casal de Cambra - Colégio Militar (Metro) via Queluz-Belas (Estação);Amadora, Sintra, Lisboa;48;48;16;não
+Carris Metropolitana;1721;Colégio Militar (Metro) - Massamá (Casal Olival) via Amadora Este (Metro);Sintra, Amadora, Lisboa;34;34;12;não
+Carris Metropolitana;1722;Alfragide (Centro Comercial) - Hospital São Francisco Xavier;Oeiras, Lisboa;42;42;11;sim
+Carris Metropolitana;1723;Carnaxide (Av Portugal) - Marquês Pombal (Metro);Oeiras, Lisboa;14;14;15;não
+Carris Metropolitana;1724;Linda-a-Velha – Marquês Pombal (Metro) via Alto Sta Catarina;Oeiras, Lisboa;24;24;15;não
+Carris Metropolitana;1725;Marquês Pombal (Metro) - Oeiras (Estação Norte);Oeiras, Lisboa;33;33;10;não
+Carris Metropolitana;1726;Marquês Pombal (Metro) - Queijas (PSP);Oeiras, Lisboa;42;42;13;não
+Carris Metropolitana;1728;Marquês Pombal (Metro) - Queijas (PSP) via Linda-a-Velha;Oeiras, Lisboa, Amadora;59;59;15;sim
+Carris Metropolitana;1729;Marquês Pombal (Metro) - Queluz Baixo (Centro Comercial);Oeiras, Lisboa;18;18;12;não
+Carris Metropolitana;1730;Marquês Pombal (Metro) - Queluz Baixo (Centro Comercial) via Linda-a-Velha;Oeiras, Lisboa;64;64;13;não
+Carris Metropolitana;1731;Agualva-Cacém (Estação) - Hospital São Francisco Xavier;Oeiras, Sintra, Lisboa;65;65;11;sim
+Carris Metropolitana;1733;Marquês Pombal (Metro) - São Marcos via Queijas (Rotunda) e Taguspark;Oeiras, Lisboa, Sintra;23;23;12;não
+Carris Metropolitana;1740;Marquês de Pombal (Metro)- Algueirão-Mem Martins (Estação);Sintra, Amadora, Lisboa;54;54;14;não
+Carris Metropolitana;1741;Marquês de Pombal (Metro)- Monte Abraão (Estação) via Algés;Oeiras, Lisboa, Amadora, Sintra;56;56;13;não
+Carris Metropolitana;1997;Cascais - Caxias;Cascais, Oeiras;12;12;11;não
+Carris Metropolitana;2002;A-dos-Cãos - Loures (Centro Saúde);Loures;21;21;5;não
+Carris Metropolitana;2003;Guerreiros - Guerreiros;Loures;13;13;3;não
+Carris Metropolitana;2004;Bairro de Santa Maria - Loures (Centro Saúde);Loures;16;16;5;não
+Carris Metropolitana;2006;Bucelas | Circular via Vila Nova;Loures;40;40;4;não
+Carris Metropolitana;2008;Bucelas - Mato da Cruz | Circular via Solcasa;Loures, Vila Franca de Xira;34;34;4;não
+Carris Metropolitana;2011;Cabeço de Montachique - Loures (C Saúde) via Bairro Novo de Palhais e Murteira;Loures;35;35;11;sim
+Carris Metropolitana;2014;Frielas - Torres da Bela Vista via Santo António dos Cavaleiros;Loures, Odivelas;32;32;5;não
+Carris Metropolitana;2016;Torre dos Trotes - Hospital Beatriz Ângelo;Loures;24;24;5;não
+Carris Metropolitana;2020;Santo António dos Cavaleiros | Circular via Paradela;Loures;45;45;5;sim
+Carris Metropolitana;2021;Santo Antão do Tojal | Circular via Loures;Loures;63;63;5;não
+Carris Metropolitana;2024;Santo António dos Cavaleiros | Circular via Cidade Nova;Loures;43;43;4;sim
+Carris Metropolitana;2026;Loures | Circular via Rua da República;Loures;46;46;5;não
+Carris Metropolitana;2028;Loures | Circular via Santo António dos Cavaleiros;Loures;59;59;5;sim
+Carris Metropolitana;2029;Moscavide (Urbanização Jardins do Cristo Rei) | Circular via Portela;Loures, Lisboa;30;30;7;não
+Carris Metropolitana;2030;Sacavém (Centro Saúde) | Circular via Fetais;Loures;34;34;5;sim
+Carris Metropolitana;2031;Sacavém (Centro Saúde) | Circular;Loures;30;30;4;não
+Carris Metropolitana;2032;Sacavém (Estação) | Circular via São João da Talha;Loures;43;43;11;não
+Carris Metropolitana;2034;Santa Iria da Azóia (Estação) | Circular;Loures;39;39;4;não
+Carris Metropolitana;2035;Tojal (Jardim) - Santo Antão do Tojal via MARL;Loures;25;25;5;não
+Carris Metropolitana;2036;Camarate | Circular;Loures;41;41;5;não
+Carris Metropolitana;2037;Zambujal | Circular via Infantado;Loures;63;63;5;não
+Carris Metropolitana;2038;Bucelas | Circular via Loures;Loures;93;93;4;não
+Carris Metropolitana;2039;Bucelas - Zambujal via Sete Casas e Loures;Loures;80;80;7;sim
+Carris Metropolitana;2040;Loures | Circular via Urmeira;Loures;46;46;4;não
+Carris Metropolitana;2103;Antas - Mafra (Parque Desportivo);Mafra;37;37;20;não
+Carris Metropolitana;2106;Bocal - Mafra (Parque Desportivo);Mafra;59;59;5;não
+Carris Metropolitana;2108;Cachoeira - Malveira;Mafra;34;34;8;não
+Carris Metropolitana;2110;Carvalhal - Mafra (Parque Desportivo) via Mata Grande e Valverde;Mafra;38;38;5;não
+Carris Metropolitana;2112;Casais de São Lourenço - Ericeira (Terminal);Mafra;26;26;4;não
+Carris Metropolitana;2116;Encarnação - Mafra (Parque Desportivo);Mafra;29;29;5;não
+Carris Metropolitana;2117;Encarnação (Cemitério) - Ericeira (Terminal) via Ribamar;Mafra;49;49;5;não
+Carris Metropolitana;2120;Enxara do Bispo - Ericeira (Terminal);Mafra;46;46;5;sim
+Carris Metropolitana;2121;Enxara do Bispo - Gradil;Mafra;18;18;4;não
+Carris Metropolitana;2123;Praia da Foz do Lizandro - Praia de Ribeira d'Ilhas;Mafra;22;22;5;não
+Carris Metropolitana;2124;Urbana da Ericeira 1 | Circular via Colinas do Atlantico;Mafra;40;40;5;não
+Carris Metropolitana;2125;Urbana da Ericeira 2 | Circular via Vale Carneiro;Mafra;15;15;4;sim
+Carris Metropolitana;2126;Ericeira | Circular;Mafra;24;24;10;sim
+Carris Metropolitana;2128;Ericeira (Terminal) - Fonte Boa da Brincosa;Mafra;7;7;4;não
+Carris Metropolitana;2132;Ericeira (Terminal) - Mafra (Palacio);Mafra;32;32;7;sim
+Carris Metropolitana;2133;Ericeira (Terminal) - Mafra (Palácio) via Carvoeira Montesouros e Av. Portugal;Mafra;40;40;4;não
+Carris Metropolitana;2135;Igreja Nova - Venda do Pinheiro (Núcleo Empresarial Sul);Mafra;25;25;5;não
+Carris Metropolitana;2136;Jerumelo - Mafra (Terminal);Mafra;21;21;5;não
+Carris Metropolitana;2141;Mafra (Terminal) - Ribamar;Mafra;26;26;4;não
+Carris Metropolitana;2142;Mafra (Almada) | Circular;Mafra;31;31;4;sim
+Carris Metropolitana;2146;Malveira (Centro Saúde) | Circular;Mafra;38;38;3;não
+Carris Metropolitana;2149;Prezinheira - Venda do Pinheiro (Terminal);Mafra;26;26;8;não
+Carris Metropolitana;2151;Venda do Pinheiro (Terminal) - Vila de Canas;Mafra;22;22;9;não
+Carris Metropolitana;2152;Antas - Malveira (Escola);Mafra;32;32;4;não
+Carris Metropolitana;2202;Arroja - Senhor Roubado (Metro);Odivelas;16;16;5;não
+Carris Metropolitana;2203;Arroja | Circular via Odivelas (Metro);Odivelas;30;30;5;não
+Carris Metropolitana;2206;Caneças (Escola Secundária) - Senhor Roubado (Metro) via Patameiras (Centro Comercial);Odivelas;28;28;5;não
+Carris Metropolitana;2207;Caneças (Escola Secundária) - Odivelas (Metro);Odivelas;21;21;5;não
+Carris Metropolitana;2209;Caneças (Escola Secundária) - Senhor Roubado (Metro) via Casal do Bispo;Odivelas, Sintra;37;37;5;não
+Carris Metropolitana;2210;Jardim da Amoreira | Circular via Colinas do Cruzeiro;Odivelas;55;55;4;não
+Carris Metropolitana;2212;Odivelas (Centro Comercial) | Circular;Odivelas;28;28;4;não
+Carris Metropolitana;2213;Odivelas (Metro) | Circular via Famões;Odivelas;57;57;5;não
+Carris Metropolitana;2215;Odivelas (Metro) - Ramada (Bons Dias);Odivelas;16;16;5;não
+Carris Metropolitana;2217;Odivelas (Metro) | Circular via Casal Chapim;Odivelas;41;41;5;sim
+Carris Metropolitana;2218;Odivelas (Metro) | Circular via Colinas do Cruzeiro;Odivelas;21;21;0;não
+Carris Metropolitana;2219;Odivelas (Metro) | Circular via Póvoa de Santo Adrião;Odivelas;31;31;4;não
+Carris Metropolitana;2220;Olival Basto | Circular via Póvoa de Santo Adrião e Odivelas (Metro);Odivelas;28;28;4;não
+Carris Metropolitana;2221;Póvoa de Santo Adrião (Parque Urbano) - Senhor Roubado (Metro);Odivelas;14;14;3;não
+Carris Metropolitana;2222;Ramada | Circular;Odivelas;23;23;5;não
+Carris Metropolitana;2223;Senhor Roubado (Metro) | Circular via Casal Novo;Odivelas;54;54;5;não
+Carris Metropolitana;2224;Arroja | Circular via Odivelas (Centro Comercial);Odivelas;32;32;5;não
+Carris Metropolitana;2225;Odivelas (Metro) | Circular via Arroja;Odivelas;44;44;5;sim
+Carris Metropolitana;2301;Alverca (Estação) | Circular;Vila Franca de Xira;29;29;11;não
+Carris Metropolitana;2303;Alverca (Estação) - Arcena;Vila Franca de Xira;21;21;4;não
+Carris Metropolitana;2304;Alverca (Estação) - Alhandra;Vila Franca de Xira;36;36;11;não
+Carris Metropolitana;2306;Alverca (Estação) - Vila Franca de Xira;Vila Franca de Xira;31;31;6;sim
+Carris Metropolitana;2307;Arcena - Vila Franca de Xira;Vila Franca de Xira;28;28;5;não
+Carris Metropolitana;2308;Alhandra | Circular;Vila Franca de Xira;33;33;8;não
+Carris Metropolitana;2309;Vila Franca de Xira | Circular via Alhandra;Vila Franca de Xira;83;83;5;não
+Carris Metropolitana;2310;Bom Retiro - Carregado (Estação);Vila Franca de Xira;47;47;7;não
+Carris Metropolitana;2315;Castanheira do Ribatejo (Estação) | Circular via Hospital;Vila Franca de Xira;47;47;7;não
+Carris Metropolitana;2317;Fonte Santa - Póvoa de Santa Iria (Estação);Vila Franca de Xira;31;31;5;não
+Carris Metropolitana;2318;Póvoa de Santa Iria (Estação) | Circular via Forte da Casa;Vila Franca de Xira;21;21;4;não
+Carris Metropolitana;2319;Forte da Casa | Circular via Póvoa de Santa Iria;Vila Franca de Xira;32;32;5;não
+Carris Metropolitana;2325;Póvoa de Santa Iria (Estação) - Verdelha Ruivo;Vila Franca de Xira;15;15;5;não
+Carris Metropolitana;2327;Póvoa de Santa Iria (Estação) | Circular via Vialonga;Vila Franca de Xira;36;36;4;não
+Carris Metropolitana;2328;Quinta da Piedade - Vila Franca de Xira;Vila Franca de Xira;39;39;11;não
+Carris Metropolitana;2329;Alhandra (Escola) - Alverca (Estação);Vila Franca de Xira;26;26;8;não
+Carris Metropolitana;2331;Torre de Cima e Capelas - Vila Franca de Xira (Hospital);Vila Franca de Xira;25;25;5;não
+Carris Metropolitana;2333;Vila Franca de Xira - Vila Franca de Xira (Hospital) via N1;Vila Franca de Xira;12;12;4;não
+Carris Metropolitana;2335;Póvoa de Santa Iria | Circular via Escola Básica Norte;Vila Franca de Xira;35;35;5;não
+Carris Metropolitana;2336;Póvoa de Santa Iria | Circular via Centro de Saúde;Vila Franca de Xira;36;36;5;não
+Carris Metropolitana;2337;Vila Franca de Xira (Estação) | Circular;Vila Franca de Xira;21;21;4;não
+Carris Metropolitana;2502;Bucelas - Malveira;Loures, Mafra;33;33;4;não
+Carris Metropolitana;2504;Carrascal - Ponte de Lousa;Mafra, Loures;23;23;5;sim
+Carris Metropolitana;2505;Loures (Centro Comercial) - Malveira (Terminal);Loures, Mafra;43;43;5;não
+Carris Metropolitana;2506;Milharado (CASO) - Ponte de Lousa;Mafra, Loures;25;25;10;não
+Carris Metropolitana;2511;Caneças (Escola Secundária) - Loures (Centro Comercial) via Bairro CTT;Odivelas, Loures;40;40;5;sim
+Carris Metropolitana;2513;Caneças (Escola Secundária) - Loures;Loures, Odivelas;27;27;5;não
+Carris Metropolitana;2515;Odivelas (Metro) | Circular via Bairro da Paradela;Odivelas, Loures;36;36;5;não
+Carris Metropolitana;2516;Senhor Roubado (Metro) | Circular via Bairro da Paradela;Odivelas, Loures;46;46;5;não
+Carris Metropolitana;2517;Odivelas (Metro) | Circular via Loures (Hospital) e Jardim da Amoreira;Odivelas, Loures;52;52;5;não
+Carris Metropolitana;2518;Frielas - Senhor Roubado (Metro) via Zona Comercial;Loures, Odivelas;29;29;7;não
+Carris Metropolitana;2522;Jardim da Amoreira - Sr. Roubado (Metro) via Montemor;Odivelas, Loures;23;23;5;não
+Carris Metropolitana;2523;Jardim da Amoreira - Odivelas (Metro) via Montemor;Odivelas, Loures;31;31;5;sim
+Carris Metropolitana;2524;Odivelas (Metro) | Circular via Loures (Hospital);Odivelas, Loures;46;46;5;não
+Carris Metropolitana;2525;Santo Antão do Tojal - Senhor Roubado (Metro);Loures, Odivelas;49;49;4;não
+Carris Metropolitana;2526;Loures (Centro Comercial) - Odivelas (Metro) via Cidade Nova;Odivelas, Loures;27;27;4;não
+Carris Metropolitana;2530;Alverca (Estação) - Bucelas via Malvarosa;Vila Franca de Xira, Loures;31;31;5;não
+Carris Metropolitana;2532;Alverca (Estação) - Loures;Vila Franca de Xira, Loures;63;63;5;não
+Carris Metropolitana;2533;Alverca (Estação) - Santo Antão do Tojal;Vila Franca de Xira, Loures;56;56;8;sim
+Carris Metropolitana;2534;Loures (Supermercado) - Santa Iria da Azóia;Loures, Vila Franca de Xira;29;29;4;não
+Carris Metropolitana;2535;Loures - Vila Franca de Xira;Vila Franca de Xira, Loures;47;47;5;sim
+Carris Metropolitana;2536;Bairro dos Monjões | Circular via Póvoa de Santa Iria;Vila Franca de Xira, Loures;28;28;5;sim
+Carris Metropolitana;2537;Póvoa de Santa Iria - Santo Antão do Tojal;Vila Franca de Xira, Loures;50;50;5;não
+Carris Metropolitana;2538;Póvoa de Santa Iria (Estação) - Santo Antão do Tojal via Alpriate;Vila Franca de Xira, Loures;64;64;5;não
+Carris Metropolitana;2539;Santa Iria da Azóia (Estação) | Circular via São João da Talha;Loures, Vila Franca de Xira;57;57;25;não
+Carris Metropolitana;2540;Santa Iria da Azóia (Estação) - MARL;Vila Franca de Xira, Loures;48;48;5;não
+Carris Metropolitana;2601;Loures (Centro Comercial) - Reboleira (Estação);Odivelas, Loures, Amadora;72;72;5;sim
+Carris Metropolitana;2605;Agualva-Cacém (Estação) - Loures;Sintra, Loures, Odivelas, Amadora;58;58;5;não
+Carris Metropolitana;2610;Odivelas (Metro) - UBBO;Odivelas, Amadora;13;13;5;não
+Carris Metropolitana;2611;Santo António dos Cavaleiros – UBBO;Odivelas, Loures, Amadora;50;50;5;não
+Carris Metropolitana;2620;Covas de Ferro - Loures (Centro Saúde);Loures, Sintra;33;33;12;não
+Carris Metropolitana;2621;Covas de Ferro - Pinheiro de Loures;Loures, Sintra;24;24;7;não
+Carris Metropolitana;2625;Mafra (Terminal) - São João das Lampas;Sintra, Mafra;43;43;5;não
+Carris Metropolitana;2626;Mafra (Parque Desportivo) - Portela de Sintra (Estação);Sintra, Mafra;51;51;5;não
+Carris Metropolitana;2627;Mafra (Parque Desportivo) - Ribeira dos Tostões;Mafra, Sintra;34;34;5;não
+Carris Metropolitana;2630;Caneças (Escola Secundária) | Circular;Odivelas, Sintra;30;30;5;não
+Carris Metropolitana;2631;Caneças (Escola Secundária) - Odivelas (Metro) via Quinta das Pretas;Odivelas, Sintra;33;33;5;sim
+Carris Metropolitana;2632;Caneças (Escola Secundária) - Odivelas (Metro) via Bairro Sol Nascente;Odivelas, Sintra;37;37;4;não
+Carris Metropolitana;2706;Bucelas - Lisboa (Campo Grande) via Infantado;Loures, Lisboa;10;10;3;não
+Carris Metropolitana;2708;Casal da Aguieira - Lisboa (Estação do Oriente);Loures, Lisboa;28;28;7;não
+Carris Metropolitana;2709;Bairro de Angola | Circular via Camarate;Loures, Lisboa;48;48;5;não
+Carris Metropolitana;2710;Alto do Moinho - Lisboa (Campo Grande);Loures, Lisboa;28;28;5;sim
+Carris Metropolitana;2711;Charneca - Lisboa (Estação do Oriente);Loures, Lisboa;45;45;5;não
+Carris Metropolitana;2713;Lisboa (Campo Grande) | Circular via Charneca;Loures, Lisboa;62;62;7;não
+Carris Metropolitana;2714;Lisboa (Campo Grande) - Sacavém (Jardim);Loures, Lisboa;36;36;13;não
+Carris Metropolitana;2715;Lisboa (Campo Grande) - Santo António dos Cavaleiros via IC22 e Igreja;Loures, Lisboa;12;12;0;não
+Carris Metropolitana;2716;Lisboa (Campo Grande) - Santo António dos Cavaleiros via IC22 e Cidade Nova;Loures, Lisboa;11;11;5;não
+Carris Metropolitana;2717;Lisboa (Campo Grande) - Loures (Centro Comercial) via IC22 e Torres da Bela Vista;Loures, Lisboa;10;10;4;não
+Carris Metropolitana;2718;Infantado - Lisboa (Campo Grande);Loures, Lisboa;8;8;3;não
+Carris Metropolitana;2719;Fanhões - Lisboa (Campo Grande);Loures, Lisboa;35;35;5;não
+Carris Metropolitana;2720;Lisboa (Campo Grande) - Loures (Bairro da Urmeira);Loures, Lisboa;15;15;5;não
+Carris Metropolitana;2722;Lisboa (Areeiro) - Via Rara;Loures, Lisboa;50;50;10;não
+Carris Metropolitana;2723;Lisboa (Campo Grande) - Zambujal;Loures, Lisboa;20;20;4;não
+Carris Metropolitana;2724;Lisboa (Estação do Oriente) - Loures via Túnel do Grilo e Santo António dos Cavaleiros;Loures, Lisboa;22;22;5;não
+Carris Metropolitana;2725;Lisboa (Estação do Oriente) - Loures (Centro Comercial);Loures, Lisboa;45;45;5;não
+Carris Metropolitana;2726;Lisboa (Estação Oriente) - Loures via Camarate;Loures, Lisboa;40;40;5;sim
+Carris Metropolitana;2727;Lisboa (Estação do Oriente) - Loures via Unhos;Loures, Lisboa;58;58;5;não
+Carris Metropolitana;2728;Bairro da Covina - Lisboa (Estação do Oriente);Loures, Lisboa;28;28;5;não
+Carris Metropolitana;2729;Lisboa (Estação do Oriente) - Portela da Azóia;Loures, Lisboa;40;40;5;sim
+Carris Metropolitana;2730;Lisboa (Estação do Oriente) - Santa Iria da Azóia;Loures, Lisboa;33;33;4;não
+Carris Metropolitana;2731;Lisboa (Estação do Oriente) | Circular via Portela;Loures, Lisboa;38;38;4;não
+Carris Metropolitana;2733;Loures (Supermercado) - Moscavide (Metro);Loures, Lisboa;59;59;7;sim
+Carris Metropolitana;2734;Prior Velho - Sacavém (Estação);Loures, Lisboa;26;26;12;não
+Carris Metropolitana;2735;Urbana de Sacavém | Circular via Prior Velho;Loures, Lisboa;47;47;11;não
+Carris Metropolitana;2736;Lisboa (Campo Grande) | Circular via Sacavém;Loures, Lisboa;63;63;7;não
+Carris Metropolitana;2740;Ericeira (Terminal) - Lisboa (Campo Grande) via A8;Mafra, Lisboa;46;46;7;não
+Carris Metropolitana;2741;Ericeira (Terminal) - Lisboa (Campo Grande) via Freixeira e A8;Mafra, Loures, Lisboa;57;57;5;não
+Carris Metropolitana;2743;Lisboa (Campo Grande) - Póvoa da Galega via A8 e Sete Casas;Loures, Mafra, Lisboa;22;22;3;não
+Carris Metropolitana;2744;Lisboa (Campo Grande) - Póvoa da Galega via A8 Lousa e Freixeira;Mafra, Loures, Lisboa;34;34;1;sim
+Carris Metropolitana;2745;Póvoa da Galega - Lisboa (Campo Grande) via Murteira;Loures, Mafra, Lisboa;40;40;5;não
+Carris Metropolitana;2746;Lisboa (Campo Grande) - Venda do Pinheiro via Milharado e A8 Lousa;Mafra, Loures, Lisboa;32;32;4;não
+Carris Metropolitana;2750;Bucelas - Lisboa (Campo Grande) via Cabeço de Montachique e Odivelas (Metro);Loures, Odivelas, Mafra, Lisboa;89;89;5;não
+Carris Metropolitana;2751;Ericeira (Terminal) - Lisboa (Campo Grande);Mafra, Loures, Odivelas, Lisboa;94;94;5;sim
+Carris Metropolitana;2752;Lisboa (Campo Grande) - Malveira (Terminal);Loures, Mafra, Odivelas, Lisboa;54;54;5;não
+Carris Metropolitana;2753;Lisboa (Campo Grande) - Milharado (CASO) via Lousa;Loures, Mafra, Odivelas, Lisboa;67;67;5;não
+Carris Metropolitana;2754;Lisboa (Campo Grande) - Póvoa da Galega via Guerreiros e Lousa;Loures, Odivelas, Mafra, Lisboa;64;64;9;sim
+Carris Metropolitana;2755;Lisboa (Campo Grande) - Povoa da Galega via Casais do Forno;Loures, Mafra, Odivelas, Lisboa;62;62;5;sim
+Carris Metropolitana;2756;Lisboa (Campo Grande) - Povoa da Galega via Urbanização do Almirante;Loures, Mafra, Odivelas, Lisboa;53;53;5;não
+Carris Metropolitana;2758;Lisboa (Campo Grande) - Mafra (Terminal);Loures, Mafra, Odivelas, Lisboa;76;76;5;sim
+Carris Metropolitana;2759;Guerreiros - Lisboa (Campo Grande) via A8;Loures, Lisboa;15;15;4;não
+Carris Metropolitana;2761;Bucelas - Lisboa (Campo Grande) via Cabeço de Montachique e Ramada;Loures, Odivelas, Mafra, Lisboa;89;89;4;não
+Carris Metropolitana;2762;Bucelas - Lisboa (Campo Grande) via Ribas;Loures, Lisboa;48;48;5;não
+Carris Metropolitana;2764;Bucelas - Lisboa (Campo Grande) via Lumiar;Loures, Odivelas, Lisboa;42;42;5;não
+Carris Metropolitana;2765;Lisboa (C. Grande) - Cabeço de Montachique via Palhais;Loures, Mafra, Odivelas, Lisboa;56;56;5;sim
+Carris Metropolitana;2768;Bairro da Paradela - Lisboa (Campo Grande);Odivelas, Loures, Lisboa;22;22;5;não
+Carris Metropolitana;2769;Lisboa (Campo Grande) - Santo António dos Cavaleiros via Cidade Nova;Loures, Odivelas, Lisboa;26;26;5;não
+Carris Metropolitana;2770;Lisboa (Campo Grande) - Santo António dos Cavaleiros via Lumiar e Cidade Nova;Loures, Odivelas, Lisboa;31;31;5;sim
+Carris Metropolitana;2772;Lisboa (Campo Grande) - Torres da Bela Vista via Lumiar;Loures, Odivelas, Lisboa;27;27;5;não
+Carris Metropolitana;2774;Frielas - Lisboa (Campo Grande);Loures, Odivelas, Lisboa;29;29;5;não
+Carris Metropolitana;2776;Guerreiros - Lisboa (Campo Grande);Loures, Odivelas, Lisboa;31;31;5;não
+Carris Metropolitana;2780;Loures (Centro Comercial) - Pontinha (Metro);Odivelas, Loures, Lisboa;58;58;5;não
+Carris Metropolitana;2781;Loures (Centro Comercial) - Pontinha (Metro) via Ramada;Odivelas, Loures, Lisboa;39;39;5;sim
+Carris Metropolitana;2782;Bucelas - Lisboa (Campo Grande) via Ribas e Manjoeira;Loures, Lisboa;56;56;5;não
+Carris Metropolitana;2785;Covas de Ferro - Lisboa (Campo Grande);Loures, Sintra, Odivelas, Lisboa;47;47;7;sim
+Carris Metropolitana;2790;Alverca (Estação) - Lisboa (Areeiro);Vila Franca de Xira, Loures, Lisboa;53;53;5;não
+Carris Metropolitana;2792;Arcena - Lisboa (Estação do Oriente);Vila Franca de Xira, Loures, Lisboa;40;40;5;sim
+Carris Metropolitana;2793;Lisboa (Campo Grande) - Quinta da Piedade via EN10;Loures, Lisboa, Vila Franca de Xira;49;49;5;não
+Carris Metropolitana;2794;Forte da Casa (Largo) - Lisboa (Estação do Oriente);Vila Franca de Xira, Loures, Lisboa;31;31;5;não
+Carris Metropolitana;2795;Lisboa (Campo Grande) - Santa Iria da Azóia;Loures, Lisboa;44;44;5;não
+Carris Metropolitana;2796;Lisboa (Campo Grande) - Vialonga via Infantado;Vila Franca de Xira, Loures, Lisboa;39;39;5;não
+Carris Metropolitana;2797;Lisboa (Campo Grande) - Vialonga via A8 e A9;Vila Franca de Xira, Lisboa, Loures;29;29;5;sim
+Carris Metropolitana;2801;Ericeira (Terminal) - Lisboa (Campo Grande) via A21/A8;Mafra, Lisboa;4;4;0;não
+Carris Metropolitana;2802;Lisboa (Campo Grande) - Mafra (Terminal) via A21;Mafra, Lisboa;8;8;3;não
+Carris Metropolitana;2803;Ericeira (Terminal) - Lisboa (Campo Grande) via Mafra e A21/A8;Mafra, Lisboa;28;28;4;sim
+Carris Metropolitana;2804;Mafra - Lisboa (Campo Grande) via A8;Mafra, Lisboa;25;25;4;sim
+Carris Metropolitana;2805;Encarnação - Lisboa (Campo Grande);Mafra, Lisboa;48;48;7;não
+Carris Metropolitana;2806;Lisboa (Campo Grande) - Livramento;Mafra, Lisboa;32;32;5;não
+Carris Metropolitana;2807;Lisboa (Campo Grande) - Zambujal via Mafra;Mafra, Lisboa;39;39;5;sim
+Carris Metropolitana;2810;Arroja - Lisboa (Campo Grande);Odivelas, Lisboa;18;18;5;não
+Carris Metropolitana;2811;Caneças (Bairro do Monte Verde) - Lisboa (Colégio Militar);Odivelas, Lisboa;32;32;4;não
+Carris Metropolitana;2812;Caneças (Escola Secundária) - Lisboa (Campo Grande) via Senhor Roubado (Metro);Odivelas, Lisboa;26;26;4;não
+Carris Metropolitana;2813;Caneças - Lisboa (Colégio Militar);Odivelas, Lisboa;31;31;5;não
+Carris Metropolitana;2814;Casal Novo - Pontinha (Metro);Odivelas, Lisboa;31;31;6;não
+Carris Metropolitana;2816;Lisboa (Campo Grande) - Ramada (Bairro dos Bons Dias);Odivelas, Lisboa;20;20;4;não
+Carris Metropolitana;2817;Lisboa (Colégio Militar) - Odivelas (Metro) via Serra da Luz;Odivelas, Lisboa;23;23;5;não
+Carris Metropolitana;2818;Lisboa (Colégio Militar) - Serra da Amoreira;Odivelas, Lisboa;41;41;5;não
+Carris Metropolitana;2821;Loures (Centro Comercial) - Pontinha (Metro) via Cidade Nova;Odivelas, Loures, Lisboa;52;52;5;não
+Carris Metropolitana;2824;Pontinha (Metro) - Senhor Roubado (Metro) via Serra da Luz;Odivelas, Lisboa;18;18;5;não
+Carris Metropolitana;2830;Caneças - Lisboa (Colégio Militar) via Casal do Bispo;Odivelas, Sintra, Lisboa;36;36;5;não
+Carris Metropolitana;2831;Caneças (Escola Secundária) - Pontinha (Metro) via Casal do Bispo e Vale Grande;Odivelas, Sintra, Amadora, Lisboa;50;50;5;não
+Carris Metropolitana;2833;Pontinha (Metro) | Circular via Casal Novo;Odivelas, Sintra, Lisboa;58;58;6;não
+Carris Metropolitana;2841;Lisboa (Campo Grande) - Sobralinho via A1 e Arcena;Vila Franca de Xira, Lisboa;33;33;4;sim
+Carris Metropolitana;2842;Lisboa (Campo Grande) - Vila Franca de Xira via Alverca e N10;Vila Franca de Xira, Lisboa;30;30;11;não
+Carris Metropolitana;2900;Lisboa (Campo Grande) - São Sebastião;Mafra, Sobral de Monte Agraço, Lisboa;34;34;5;não
+Carris Metropolitana;2901;Rolia - Venda do Pinheiro (Terminal);Mafra, Loures, Arruda dos Vinhos;57;57;9;sim
+Carris Metropolitana;2905;Aranha (Rotunda) - Ericeira (Terminal);Mafra, Torres Vedras;40;40;5;não
+Carris Metropolitana;2906;Assenta - Encarnação Cruz;Mafra, Torres Vedras;14;14;5;não
+Carris Metropolitana;2908;Cambelas - Encarnação Cruz;Mafra, Torres Vedras;19;19;5;não
+Carris Metropolitana;2910;Ervideira - Malveira (Terminal);Mafra, Sobral de Monte Agraço;37;37;6;sim
+Carris Metropolitana;2911;Ervideira - Malveira (Terminal);Mafra, Sobral de Monte Agraço;45;45;5;não
+Carris Metropolitana;2913;Mafra (Parque Desportivo) - Pero Negro (Estação);Mafra, Sobral de Monte Agraço;41;41;5;sim
+Carris Metropolitana;2914;Mafra (Parque Desportivo) - São Pedro da Cadeira (Rotunda da Aranha);Mafra, Torres Vedras;43;43;5;não
+Carris Metropolitana;2920;A-do-Mourão - Alverca (Estação);Vila Franca de Xira, Arruda dos Vinhos;21;21;8;não
+Carris Metropolitana;2921;Vila Franca de Xira - Arruda dos Vinhos via Alhandra;Vila Franca de Xira, Arruda dos Vinhos;41;41;4;não
+Carris Metropolitana;2926;Castanheira (Estação) - Vila Franca de Xira via Cachoeiras;Vila Franca de Xira, Alenquer;53;53;6;sim
+Carris Metropolitana;2927;Castanheira (Estação) - Vila Franca de Xira via Montegordo;Vila Franca de Xira;39;39;5;sim
+Carris Metropolitana;2928;Arruda dos Vinhos - Vila Franca de Xira via Casais da Granja;Vila Franca de Xira, Arruda dos Vinhos, Alenquer;37;37;5;não
+Carris Metropolitana;3001;Almada (Cristo Rei) - Cacilhas (Terminal);Almada;15;15;9;não
+Carris Metropolitana;3003;Almada Forum - Cacilhas (Terminal);Almada;18;18;10;não
+Carris Metropolitana;3004;Almada Forum - Marisol;Almada, Seixal;42;42;9;sim
+Carris Metropolitana;3005;Flexibus Almada | Circular;Almada;37;37;10;não
+Carris Metropolitana;3007;Bairro Fundo Fomento - Cacilhas (Terminal);Almada;32;32;12;não
+Carris Metropolitana;3008;Monte de Caparica - Quintinhas;Almada;25;25;8;não
+Carris Metropolitana;3009;Cacilhas (Terminal) - Trafaria (Terminal);Almada;33;33;12;sim
+Carris Metropolitana;3011;Cacilhas (Terminal) - Costa da Caparica via Escola José Cardoso Pires;Almada;30;30;15;não
+Carris Metropolitana;3012;Cacilhas (Terminal) - Fonte da Telha;Almada;50;50;11;não
+Carris Metropolitana;3013;Cacilhas (Terminal) - Feijó (Almada Forum);Almada;25;25;11;não
+Carris Metropolitana;3017;Charneca de Caparica - Pragal (Estação);Almada;37;37;10;não
+Carris Metropolitana;3018;Charneca de Caparica - Sobreda;Almada;14;14;10;não
+Carris Metropolitana;3019;Charneca de Caparica - Trafaria (Terminal);Almada;24;24;10;sim
+Carris Metropolitana;3021;Costa da Caparica (Terminal) - Monte de Caparica (FCT);Almada;29;29;15;não
+Carris Metropolitana;3022;Costa da Caparica (Terminal) - Cacilhas (Terminal);Almada;33;33;13;não
+Carris Metropolitana;3023;Costa da Caparica (Terminal) - Laranjeiro;Almada;37;37;12;não
+Carris Metropolitana;3024;Costa da Caparica (Terminal) - Pragal (Estação);Almada;33;33;12;não
+Carris Metropolitana;3025;Costa da Caparica (Terminal) - Pragal (Estação) via IC20;Almada;7;7;9;não
+Carris Metropolitana;3026;Cova da Piedade - Hospital Garcia de Orta;Almada;26;26;12;não
+Carris Metropolitana;3027;Hospital Garcia de Orta - Sobreda;Almada;16;16;11;não
+Carris Metropolitana;3030;Fonte da Telha - Monte de Caparica (FCT);Almada;62;62;15;não
+Carris Metropolitana;3033;Monte de Caparica | Circular;Almada;26;26;13;não
+Carris Metropolitana;3034;Porto Brandão (Terminal) - Quinta do Texugo;Almada;20;20;13;sim
+Carris Metropolitana;3038;Banática - Porto Brandão;Almada;19;19;14;não
+Carris Metropolitana;3039;Cova do Vapor - Raposeira via Trafaria;Almada;18;17;56;não
+Carris Metropolitana;3040;Cacilhas (Terminal) - Quinta do Texugo;Almada;44;44;12;sim
+Carris Metropolitana;3041;Cacilhas (Terminal) - Lazarim (Pilotos);Almada;42;42;14;sim
+Carris Metropolitana;3042;Aroeira - Charneca de Caparica;Almada;33;33;10;sim
+Carris Metropolitana;3043;Charneca de Caparica - Lazarim (Casalinho da Rosa);Almada;25;25;9;sim
+Carris Metropolitana;3044;Costa da Caparica - Praia da Mata;Almada;16;16;9;não
+Carris Metropolitana;3101;Amora - Foros de Amora (Estação);Seixal;13;13;9;não
+Carris Metropolitana;3103;Corroios (Estação) - Paio Pires (Centro) via Farinheiras;Seixal;39;39;10;não
+Carris Metropolitana;3104;Corroios (Estação) - Vale de Milhaços;Seixal;23;23;10;sim
+Carris Metropolitana;3105;Fernão Ferro - Fogueteiro (Estação);Seixal;23;23;10;sim
+Carris Metropolitana;3106;Coina (Estação) - Fernão Ferro;Seixal;8;8;6;não
+Carris Metropolitana;3108;Fogueteiro - Foros de Amora (Estação);Seixal;12;12;13;não
+Carris Metropolitana;3109;Fogueteiro (Estação) - Parque Empresarial do Seixal;Seixal;11;11;9;não
+Carris Metropolitana;3110;Fogueteiro (Estação) - Redondos;Seixal;23;23;11;não
+Carris Metropolitana;3111;Fogueteiro (Estação) - Seixal (Terminal Fluvial);Seixal;22;22;11;não
+Carris Metropolitana;3112;Fogueteiro (Estação) - Seixal (Terminal Fluvial) via Paio Pires;Seixal;24;24;20;sim
+Carris Metropolitana;3113;Fogueteiro (Estação) - Seixal (Terminal Fluvial) via Quinta do Cabral;Seixal;21;21;11;sim
+Carris Metropolitana;3114;Foros de Amora (Estação) - Paio Pires (Quinta Flamância);Seixal;27;27;19;sim
+Carris Metropolitana;3116;Marisol (Valadares) - Seixal (Terminal Fluvial) via Corroios (Estação);Seixal, Almada;51;51;22;sim
+Carris Metropolitana;3118;Marisol (Valadares) - Seixal (Terminal Fluvial);Seixal, Almada;55;55;15;não
+Carris Metropolitana;3119;Pinhal Conde Cunha - Seixal (Terminal Fluvial);Seixal;42;42;11;sim
+Carris Metropolitana;3120;Fernão Ferro - Seixal (Terminal Fluvial);Seixal;44;44;13;sim
+Carris Metropolitana;3121;Seixal | Circular;Seixal;30;30;13;não
+Carris Metropolitana;3122;Casal do Sapo - Fogueteiro (Estação);Seixal, Sesimbra;24;24;12;não
+Carris Metropolitana;3123;Foros de Amora (Estação) - Quinta da Princesa;Seixal;9;9;10;não
+Carris Metropolitana;3201;Aldeia do Meco - Sesimbra (Terminal) via Aiana;Sesimbra;40;40;11;não
+Carris Metropolitana;3202;Alfarim - Sesimbra (Terminal) via Aiana;Sesimbra;44;44;16;não
+Carris Metropolitana;3203;Azoia - Sesimbra (Terminal);Sesimbra;31;31;11;não
+Carris Metropolitana;3204;Azoia - Sesimbra (Terminal) via Serra da Azoia;Sesimbra;34;34;12;não
+Carris Metropolitana;3205;Cabo Espichel - Sesimbra (Terminal);Sesimbra;32;32;12;não
+Carris Metropolitana;3206;Carrasqueira - Sesimbra (Terminal);Sesimbra;15;15;12;não
+Carris Metropolitana;3207;Carrasqueira - Sesimbra (Terminal) via Valbom e Sampaio;Sesimbra;28;28;18;não
+Carris Metropolitana;3208;Aldeia do Meco - Sesimbra (Terminal) via Zambujal;Sesimbra;36;36;11;não
+Carris Metropolitana;3209;Fetais - Sesimbra (Terminal) via Aiana;Sesimbra;35;35;32;sim
+Carris Metropolitana;3210;Lagoa de Albufeira - Sesimbra (Terminal) via Praia da Lagoa de Albufeira e do Meco;Sesimbra;55;55;10;não
+Carris Metropolitana;3211;Lagoa de Albufeira - Sesimbra (Terminal) via Sampaio;Sesimbra;63;63;14;não
+Carris Metropolitana;3212;Maçã (Rua Macieira) - Sesimbra (Terminal);Sesimbra;28;28;28;não
+Carris Metropolitana;3213;Sesimbra | Circular via Pinhal de Cima;Sesimbra;35;35;11;não
+Carris Metropolitana;3214;Sampaio - Santana;Sesimbra;18;18;9;não
+Carris Metropolitana;3215;Fornos - Sampaio (via Aiana);Sesimbra;41;41;10;sim
+Carris Metropolitana;3216;Maçã - Sampaio;Sesimbra;23;23;12;sim
+Carris Metropolitana;3217;Azoia - Sampaio;Sesimbra;30;30;9;sim
+Carris Metropolitana;3218;Sesimbra | Circular via Porto de Abrigo;Sesimbra;28;28;10;não
+Carris Metropolitana;3220;Sesimbra (Centro) | Circular;Sesimbra;31;31;11;não
+Carris Metropolitana;3221;Valbom - Sesimbra (Terminal) via Sampaio;Sesimbra;23;23;12;não
+Carris Metropolitana;3222;Quinta do Conde | Circular;Sesimbra;27;27;13;não
+Carris Metropolitana;3223;Sampaio (Moagem) - Sesimbra (Terminal);Sesimbra;2;2;18;não
+Carris Metropolitana;3503;Pragal (Estação) - Vale de Milhaços;Almada, Seixal;27;27;11;não
+Carris Metropolitana;3504;Hospital Garcia de Orta - Quintinhas;Almada, Seixal;35;35;12;não
+Carris Metropolitana;3505;Cacilhas (Terminal) - Paio Pires (Farinheiras);Seixal, Almada;51;51;14;sim
+Carris Metropolitana;3506;Cacilhas (Terminal) - Corroios (Estação) via Miratejo;Almada, Seixal;40;40;14;não
+Carris Metropolitana;3507;Cacilhas (Terminal) - Marisol;Almada, Seixal;50;50;10;não
+Carris Metropolitana;3508;Cacilhas (Terminal) - Paio Pires (Centro);Seixal, Almada;54;54;20;sim
+Carris Metropolitana;3509;Cacilhas (Terminal) - Paio Pires (Centro) via Amora e Corroios (Estação);Seixal, Almada;76;76;20;sim
+Carris Metropolitana;3510;Cacilhas (Terminal) - Lazarim (Pilotos);Almada, Seixal;36;36;14;sim
+Carris Metropolitana;3511;Cacilhas (Terminal) - Pinheirinho;Seixal, Almada;43;43;12;não
+Carris Metropolitana;3512;Cacilhas (Terminal) - Quinta Princesa;Seixal, Almada;36;36;12;não
+Carris Metropolitana;3513;Cacilhas (Terminal) - Santa Marta do Pinhal;Almada, Seixal;27;27;48;não
+Carris Metropolitana;3514;Cacilhas (Terminal) - Vale de Milhaços;Seixal, Almada;38;38;14;não
+Carris Metropolitana;3515;Corroios (Estação) - Lazarim (Pilotos);Almada, Seixal;21;21;9;sim
+Carris Metropolitana;3516;Charneca de Caparica - Corroios (Estação);Almada, Seixal;19;19;11;não
+Carris Metropolitana;3517;Chegadinho - Corroios (Estação);Almada, Seixal;16;16;11;não
+Carris Metropolitana;3518;Corroios (Estação) - Vale de Figueira;Seixal, Almada;20;20;11;não
+Carris Metropolitana;3519;Costa da Caparica (Terminal) - Corroios (Estação);Almada, Seixal;26;26;9;não
+Carris Metropolitana;3520;Costa da Caparica (Terminal) - Quinta do Brasileiro;Almada, Seixal;34;34;29;não
+Carris Metropolitana;3521;Cruz de Pau - Fonte da Telha;Seixal, Almada;35;35;11;não
+Carris Metropolitana;3523;Aroeira - Paio Pires (Quinta Flamância) via Seixal (Terminal Fluvial) e Foros de Amora (Estação);Seixal, Almada;68;68;22;sim
+Carris Metropolitana;3524;Hospital Garcia de Orta - Marisol;Almada, Seixal;35;35;14;sim
+Carris Metropolitana;3525;Hospital Garcia de Orta - Miratejo;Almada, Seixal;32;32;10;não
+Carris Metropolitana;3526;Laranjeiro - Pinheirinho;Seixal, Almada;37;37;15;sim
+Carris Metropolitana;3527;Monte de Caparica (FCT) - Paio Pires (Centro);Seixal, Almada;54;54;14;sim
+Carris Metropolitana;3535;Cacilhas (Terminal) - Quinta do Conde;Seixal, Sesimbra, Almada;89;89;25;não
+Carris Metropolitana;3536;Cacilhas (Terminal) - Sesimbra (Terminal);Seixal, Sesimbra, Almada;56;56;18;não
+Carris Metropolitana;3540;Zambujal - Coina (Estação);Sesimbra, Seixal;44;44;10;não
+Carris Metropolitana;3541;Coina (Estação) - Fernão Ferro via Casal do Sapo e Pinhal do General;Seixal, Sesimbra;23;23;10;sim
+Carris Metropolitana;3542;Coina (Estação) - Praia do Meco;Sesimbra, Seixal;23;23;9;não
+Carris Metropolitana;3543;Coina (Estação) | Circular via Quinta do Conde;Sesimbra, Seixal, Barreiro;19;19;10;não
+Carris Metropolitana;3544;Coina (Estação) - Sesimbra (Terminal) via Marco do Grilo;Sesimbra, Seixal;26;26;18;não
+Carris Metropolitana;3546;Cruz de Pau - Quinta do Conde;Seixal, Sesimbra;70;70;19;não
+Carris Metropolitana;3547;Fogueteiro (Estação) - Quinta do Conde;Seixal, Sesimbra;59;59;11;não
+Carris Metropolitana;3548;Marco do Grilo - Quinta do Conde;Sesimbra, Seixal;43;43;28;não
+Carris Metropolitana;3549;Quinta do Conde - Sesimbra (Terminal) via Sampaio e Marco do Grilo;Sesimbra, Seixal;58;58;18;não
+Carris Metropolitana;3550;Pinhal de Frades (Centro de Saúde) - Pinhal do General;Seixal, Sesimbra;32;32;9;não
+Carris Metropolitana;3601;Barreiro - Cova da Piedade (Metro);Barreiro, Almada, Seixal;45;45;12;não
+Carris Metropolitana;3605;Cacilhas (Terminal) - Setúbal (ITS) via Azeitão;Setúbal, Seixal, Almada, Sesimbra, Barreiro;74;74;15;não
+Carris Metropolitana;3615;Barreiro (Terminal) - Seixal (Terminal Fluvial);Seixal, Barreiro, Moita;45;45;14;sim
+Carris Metropolitana;3620;Coina (Estação) - Quinta do Conde;Sesimbra, Seixal, Barreiro;17;17;14;não
+Carris Metropolitana;3625;Barreiro (Fórum) - Sesimbra (Terminal);Sesimbra, Barreiro, Setúbal;43;43;18;não
+Carris Metropolitana;3626;Coina (Estação) - Vila Nogueira de Azeitão;Sesimbra, Setúbal, Barreiro;26;26;12;não
+Carris Metropolitana;3635;Coina (Estação) - Sesimbra (Terminal) via Azeitão e Sampaio;Sesimbra, Setúbal, Barreiro, Seixal;46;46;14;sim
+Carris Metropolitana;3641;Quinta do Conde - Sampaio via Azeitão;Sesimbra, Setúbal;42;42;23;não
+Carris Metropolitana;3642;Sesimbra (Terminal) - Setúbal (Hospital);Setúbal, Sesimbra;55;55;15;não
+Carris Metropolitana;3701;Almada (Hosp. Particular) - Algés (Terminal);Almada, Lisboa, Oeiras;10;10;22;não
+Carris Metropolitana;3702;Almada (Parque Urbano) - Lisboa (C. Universitária);Almada, Lisboa;15;15;8;não
+Carris Metropolitana;3703;Almada (Parque Urbano) - Lisboa (Areeiro);Almada, Lisboa;20;20;18;não
+Carris Metropolitana;3704;Charneca de Caparica - Lisboa (M. Pombal);Almada, Lisboa;29;29;25;não
+Carris Metropolitana;3705;Charneca de Caparica (Centro) - Lisboa (Sete Rios);Almada, Lisboa;19;19;23;não
+Carris Metropolitana;3706;Charneca de Caparica - Lisboa (Sete Rios) via Feijó;Almada, Lisboa;46;46;22;não
+Carris Metropolitana;3708;Costa da Caparica (Terminal) - Lisboa (C. Sodré);Almada, Lisboa;54;54;22;não
+Carris Metropolitana;3709;Costa da Caparica (Terminal) - Lisboa (M. Pombal);Almada, Lisboa;11;11;25;não
+Carris Metropolitana;3710;Costa da Caparica (Terminal) - Lisboa (Areeiro);Lisboa, Almada;16;16;22;não
+Carris Metropolitana;3711;Monte de Caparica (FCT) - Lisboa (Sete Rios);Lisboa, Almada;13;13;12;sim
+Carris Metropolitana;3715;Lisboa (M. Pombal) - Santa Marta do Pinhal;Seixal, Almada, Lisboa;31;31;48;não
+Carris Metropolitana;3716;Lisboa (Sete Rios) - Marisol;Almada, Lisboa, Seixal;44;44;19;não
+Carris Metropolitana;3717;Lisboa (Sete Rios) - Quinta do Brasileiro;Almada, Seixal, Lisboa;25;25;13;não
+Carris Metropolitana;3720;Lisboa (Sete Rios) - Quinta do Conde;Seixal, Sesimbra, Lisboa, Almada;59;59;48;não
+Carris Metropolitana;3721;Lisboa (Sete Rios) - Sesimbra (Terminal);Sesimbra, Seixal, Lisboa, Almada;37;37;18;não
+Carris Metropolitana;4001;Alcochete | Circular;Alcochete;44;44;8;não
+Carris Metropolitana;4002;São Francisco | Circular;Alcochete;38;38;14;não
+Carris Metropolitana;4101;Alhos Vedros (Escola José Afonso) - Arroteias;Moita;23;23;11;não
+Carris Metropolitana;4102;Moita (Estação) - Sarilhos Pequenos via Gaio-Rosário;Moita;20;20;9;não
+Carris Metropolitana;4103;Moita (Estação) - Sarilhos Pequenos;Moita;12;12;9;não
+Carris Metropolitana;4104;Moita | Circular via Centro;Moita;30;30;9;não
+Carris Metropolitana;4105;Moita | Circular via Carvalhinho;Moita;30;30;10;não
+Carris Metropolitana;4106;Alhos Vedros | Circular via Centro de Saúde;Moita;43;43;14;não
+Carris Metropolitana;4107;Alhos Vedros | Circular via Arroteias;Moita;41;41;16;não
+Carris Metropolitana;4202;Afonsoeiro - Bairro do Saldanha via Bairro da Calçada;Montijo;34;34;12;sim
+Carris Metropolitana;4203;Afonsoeiro - Montijo (Terminal Fluvial) via Bairro da Liberdade;Montijo;34;34;18;sim
+Carris Metropolitana;4204;Bairro do Charqueirão - Montijo (Terminal Fluvial);Montijo;30;30;17;não
+Carris Metropolitana;4205;Montijo (Terminal Fluvial) - Vale Porrim via Bairro do Charqueirão;Montijo, Alcochete;35;35;43;não
+Carris Metropolitana;4206;Bairro Esteval - Montijo (Terminal Fluvial);Montijo;21;21;12;sim
+Carris Metropolitana;4207;Montijo (Área Comercial) - Montijo (Terminal Fluvial);Montijo;26;26;14;não
+Carris Metropolitana;4208;Montijo (Terminal Fluvial) - Sarilhos Grandes (Estr. 4 Marcos);Montijo;32;32;10;sim
+Carris Metropolitana;4211;Craveiras - Pegões | Circular;Montijo;15;15;12;não
+Carris Metropolitana;4301;Palmela (Centro) - Palmela (Terminal);Palmela;11;11;9;não
+Carris Metropolitana;4302;Palmela (Estação) - Palmela (Terminal);Palmela;11;10;72;não
+Carris Metropolitana;4303;Palmela | Circular;Palmela;26;26;13;sim
+Carris Metropolitana;4304;Palmela (Terminal) - Penalva;Palmela;23;23;12;não
+Carris Metropolitana;4305;Brejos do Assa - Palmela (Terminal);Palmela;23;23;13;não
+Carris Metropolitana;4307;Loja Nova - Palmela (Terminal);Palmela;47;47;19;não
+Carris Metropolitana;4308;Palmela (Terminal) - Pinhal Novo (Estação);Palmela;27;27;12;não
+Carris Metropolitana;4310;Águas de Moura - Poceirão;Palmela;15;15;10;não
+Carris Metropolitana;4311;Asseiceira - Poceirão;Palmela;16;16;10;não
+Carris Metropolitana;4312;Poceirão - Vale Abrunheira (X) via Fernando Pó;Palmela;38;37;62;não
+Carris Metropolitana;4313;São Gonçalo - Penalva;Palmela;19;19;11;não
+Carris Metropolitana;4320;Pinhal Novo | Circular;Palmela;29;29;11;não
+Carris Metropolitana;4321;Pinhal Novo - Qta do Anjo;Palmela;22;22;9;não
+Carris Metropolitana;4322;Pinhal Novo - Rio Frio;Palmela;25;25;9;sim
+Carris Metropolitana;4401;Cachofarra - Setúbal (Hospital);Setúbal;14;14;9;não
+Carris Metropolitana;4402;Complexo Desportivo Vale Rosa - Setúbal (ITS);Setúbal;19;19;11;não
+Carris Metropolitana;4403;Ferro Engomar (Terminal) - Setúbal (Av. Luísa Todi) via ITS;Setúbal;19;19;21;não
+Carris Metropolitana;4404;Várzea (Terminal) | Circular via Bairro do Liceu;Setúbal;31;31;11;não
+Carris Metropolitana;4405;Várzea (Terminal) | Circular via ITS;Setúbal;29;29;11;não
+Carris Metropolitana;4406;Manteigadas - Setúbal (Mercado);Setúbal;23;23;13;sim
+Carris Metropolitana;4407;Manteigadas - Setúbal (Mercado) via Bairro 25 de Abril;Setúbal;27;27;23;não
+Carris Metropolitana;4409;Setúbal (Bº Quinta Santo António) - Setúbal (Bº Viso) via Montebelo;Setúbal;33;33;14;não
+Carris Metropolitana;4410;Manteigadas (Esc. Profissional) - Poço Mouro via Centro Comercial;Setúbal;32;32;11;sim
+Carris Metropolitana;4412;Morgada - Setúbal (Mercado);Setúbal;35;35;14;não
+Carris Metropolitana;4414;Outão (Hospital) - Setúbal (ITS);Setúbal;15;15;8;não
+Carris Metropolitana;4415;Outão (Hospital) - Setúbal (ITS) via Aldeia Grande;Setúbal;34;34;15;não
+Carris Metropolitana;4420;Setúbal (Centro Comercial) - Setúbal (ITS);Setúbal;25;25;18;não
+Carris Metropolitana;4422;Setúbal (Bairro Camolas) - Setúbal (Casal Figueiras);Setúbal;33;33;10;não
+Carris Metropolitana;4426;Setúbal (Bairro do Viso) - Setúbal (Bairro Quinta Santo António);Setúbal;28;28;16;não
+Carris Metropolitana;4427;Setúbal (Bela Vista) - Setúbal (Mercado);Setúbal;18;18;12;não
+Carris Metropolitana;4428;Setúbal (Casal Figueiras) - Vale Ana Gomes;Setúbal;38;38;13;sim
+Carris Metropolitana;4429;Setúbal (Centro Saúde) - Setúbal (Mercado);Setúbal;23;23;22;não
+Carris Metropolitana;4431;Setúbal (ITS) - Setúbal (Quinta Varzinha);Setúbal;6;6;8;não
+Carris Metropolitana;4432;Setúbal (ITS) - Vale de Choupo;Setúbal;40;40;14;não
+Carris Metropolitana;4434;Setúbal (Mercado 2 de Abril) - Setúbal (R. Timor);Setúbal;23;23;15;não
+Carris Metropolitana;4435;Biscainho - Praias do Sado via Brejo de Canes;Setúbal, Loures;30;29;37099;não
+Carris Metropolitana;4436;Setúbal (Mercado) - Setúbal (Terroa);Setúbal;14;14;18;não
+Carris Metropolitana;4437;Faralhão - Setúbal (ITS);Setúbal;25;25;14;não
+Carris Metropolitana;4438;Setúbal (Monte Belo Norte) - Setúbal (Saboaria);Setúbal;19;19;12;não
+Carris Metropolitana;4439;Praias do Sado - Setúbal (ITS);Setúbal;21;21;12;não
+Carris Metropolitana;4441;Setúbal (Saboaria) - Setúbal (Vale Cobro);Setúbal;17;17;15;não
+Carris Metropolitana;4451;Mitrena (Lisnave) - Setúbal (ITS);Setúbal;27;27;12;não
+Carris Metropolitana;4452;Mitrena (Portucel) - Setúbal (ITS);Setúbal;50;50;13;sim
+Carris Metropolitana;4463;Azeitão | Circular via Mercado;Setúbal;31;31;12;não
+Carris Metropolitana;4464;Azeitão | Circular via EB Vila Fresca de Azeitão;Setúbal;29;29;9;não
+Carris Metropolitana;4470;Setúbal (ITS) - Praia do Creiro via Vila Nogueira de Azeitão;Setúbal;35;35;12;não
+Carris Metropolitana;4471;Praia Albarquel | Circular;Setúbal;22;22;11;não
+Carris Metropolitana;4474;Praia da Figueirinha - Setúbal (Centro Comercial);Setúbal;24;24;10;não
+Carris Metropolitana;4481;ITS | Circular via Av. Luísa Todi;Setúbal;32;32;14;sim
+Carris Metropolitana;4482;ITS | Circular via Parque Urbano da Várzea;Setúbal;32;32;27;sim
+Carris Metropolitana;4501;Alcochete (Freeport) - Montijo (Terminal Fluvial);Alcochete, Montijo;29;29;12;não
+Carris Metropolitana;4503;Atalaia (Bairro Charqueirão) - Montijo (Bairro Areias);Montijo, Alcochete;36;36;15;sim
+Carris Metropolitana;4504;Alcochete (Freeport) - Montijo (Terminal Fluvial) via Atalaia e Passil;Montijo, Alcochete;55;55;12;não
+Carris Metropolitana;4512;Alcochete (Freeport) - Setúbal (ITS);Montijo, Palmela, Alcochete, Setúbal;73;73;13;não
+Carris Metropolitana;4514;Canha - Montijo (Terminal Rodoviário) via Pegões;Montijo, Palmela, Alcochete;85;85;18;não
+Carris Metropolitana;4515;Montijo (Terminal Rodoviário) - Pegões;Montijo, Alcochete, Palmela;38;38;18;sim
+Carris Metropolitana;4516;Montijo (Terminal Rodoviário) - Rio Frio;Montijo, Alcochete, Palmela;28;28;12;não
+Carris Metropolitana;4521;Faias - Pinhal Novo via Lagameças;Palmela, Montijo;75;75;27;sim
+Carris Metropolitana;4524;Palmela (Terminal) - Pegões;Palmela, Montijo;54;54;15;não
+Carris Metropolitana;4530;Bairro Vila Morena - Pinhal Novo;Palmela, Moita, Montijo;22;22;15;sim
+Carris Metropolitana;4531;Moita (Esc. Secundária) - Palmela (Terminal);Palmela, Moita;33;33;11;não
+Carris Metropolitana;4532;Moita (Estação) - Moita (Bairro 1º Maio);Moita, Palmela;30;30;11;não
+Carris Metropolitana;4540;Águas de Moura - Setúbal (ITS);Setúbal, Palmela;29;29;14;não
+Carris Metropolitana;4542;Algeruz - Setúbal (ITS);Setúbal, Palmela;25;25;18;não
+Carris Metropolitana;4543;Algeruz - Setúbal (ITS) via Poçoilos;Setúbal, Palmela;29;29;11;sim
+Carris Metropolitana;4544;Bairro Margaça - Setúbal (ITS);Setúbal, Palmela;34;34;33;não
+Carris Metropolitana;4546;Biscainho - Setúbal (ITS);Setúbal;27;27;23;não
+Carris Metropolitana;4548;Lagameças - Setúbal (ITS);Setúbal, Palmela;27;27;14;não
+Carris Metropolitana;4549;Palmela (Terminal) - Setúbal (ITS);Palmela, Setúbal;18;18;11;não
+Carris Metropolitana;4550;Palmela (Terminal) - Vila Nogueira de Azeitão;Palmela, Setúbal;26;26;14;não
+Carris Metropolitana;4551;Palmela (Alameda Nun'Álvares Pereira) - Setúbal (Av. Luísa Todi);Setúbal, Palmela;32;32;26;sim
+Carris Metropolitana;4552;Brejos de Azeitão (Parque do Morango) - Palmela (Terminal);Palmela, Setúbal;28;28;13;não
+Carris Metropolitana;4560;São Gonçalo - Vila Nogueira de Azeitão (Escola Básica 2 3);Setúbal, Palmela;25;25;18;não
+Carris Metropolitana;4562;Setúbal (ITS) - Vila Nogueira de Azeitão (Escola) via Palmela (Estação);Palmela, Setúbal;62;62;24;não
+Carris Metropolitana;4600;Alcochete (Freeport) - Barreiro (Terminal) via Samouco;Montijo, Moita, Alcochete, Barreiro;77;77;13;não
+Carris Metropolitana;4602;Alhos Vedros (Estação) - Barreiro (Terminal);Moita, Barreiro;28;28;10;sim
+Carris Metropolitana;4604;Barreiro (Terminal) - Moita (Esc Secundária);Moita, Barreiro;38;38;11;não
+Carris Metropolitana;4610;Bairro dos Marinheiros - Barreiro (Terminal);Barreiro, Palmela;34;34;21;não
+Carris Metropolitana;4611;Penalva - Moita (Esc. Secundária);Moita, Palmela, Barreiro;33;33;13;sim
+Carris Metropolitana;4612;Bairro dos Marinheiros - Palmela (Terminal);Palmela, Barreiro;40;40;12;não
+Carris Metropolitana;4620;Moita (Esc. Secundária) - Paio Pires;Moita, Barreiro, Seixal;53;53;24;não
+Carris Metropolitana;4621;Moita (Esc. Secundária) - Seixal (Terminal Fluvial);Seixal, Moita, Barreiro;50;50;17;sim
+Carris Metropolitana;4632;Coina (Estação) - Quinta do Anjo via Vendas de Azeitão;Setúbal, Palmela, Sesimbra, Barreiro;28;28;19;não
+Carris Metropolitana;4641;Quinta do Conde - Setúbal (ITS);Setúbal, Sesimbra;49;49;15;não
+Carris Metropolitana;4701;Lisboa (Oriente) - Vale da Amoreira;Moita, Montijo, Lisboa;20;20;25;não
+Carris Metropolitana;4702;Lisboa (Oriente) - São Francisco;Alcochete, Lisboa;18;18;13;não
+Carris Metropolitana;4704;Atalaia - Lisboa (Oriente) via B. Areias e B. Esteval;Montijo, Lisboa;20;20;11;não
+Carris Metropolitana;4705;Lisboa (Oriente) - Samouco;Montijo, Alcochete, Lisboa;23;23;15;não
+Carris Metropolitana;4706;Montijo (Urb. Alto dos Moinhos) - Lisboa (Oriente);Montijo, Lisboa;19;19;14;não
+Carris Metropolitana;4707;Lisboa (Oriente) - Montijo (Terminal Rodoviário);Montijo, Lisboa;13;13;15;sim
+Carris Metropolitana;4708;Alcochete (Freeport) - Lisboa (Oriente) via Montijo;Alcochete, Montijo, Lisboa;39;39;20;sim
+Carris Metropolitana;4710;Lisboa (Oriente) - Palmela (Terminal);Palmela, Lisboa;11;11;12;não
+Carris Metropolitana;4715;Lisboa (Oriente) - Setúbal (ITS) via Palmela;Palmela, Setúbal, Lisboa;30;30;12;não
+Carris Metropolitana;4720;Lisboa (Oriente) - Setúbal (Terminal Várzea);Setúbal, Lisboa;4;4;11;sim
+Carris Metropolitana;4721;Lisboa (Oriente) - Setúbal (ITS) | Expresso;Lisboa, Setúbal;3;3;11;sim
+Carris Metropolitana;4725;Lisboa (Sete Rios) - Setúbal (Terminal Várzea);Setúbal, Lisboa, Almada;8;8;19;não
+Carris Metropolitana;4730;Lisboa (Sete Rios) - Setúbal (ITS) via Azeitão;Setúbal, Seixal, Sesimbra, Lisboa, Barreiro, Almada;50;50;18;não
+Carris Metropolitana;4741;Lisboa (Oriente) - Vale da Amoreira | Expresso;Moita, Lisboa;9;8;61;sim
+Carris Metropolitana;4901;Landeira - Setúbal (ITS);Palmela, Setúbal, Vendas Novas;37;37;17;não
+Carris Metropolitana;4905;Faias - Vendas Novas;Montijo, Palmela, Vendas Novas;34;34;23;não
+Carris Metropolitana;4906;Setúbal (ITS) - Vendas Novas via Landeira;Setúbal, Palmela, Montijo, Vendas Novas;49;49;14;não
+Carris;10B;Campo Cebolas / circulação Graça;Lisboa;17;17;9;não
+Carris;12E;Martim Moniz - Pç. Luis Camões;Lisboa;14;14;8;não
+Carris;13B;Sapadores / circulação Sta. Apolónia;Lisboa;21;21;11;não
+Carris;15E;Pç. Figueira - Algés;Lisboa, Oeiras;23;23;8;não
+Carris;17B;Alameda D. A. Henriques / circulação Desterro;Lisboa;24;24;9;não
+Carris;18E;Cais Sodré - Cemitério Ajuda;Lisboa;21;21;17;não
+Carris;19B;Campo Mártires Pátria / circulação S. Bento;Lisboa;24;24;10;não
+Carris;201;Cais Sodré - Linda-a-Velha;Lisboa, Oeiras;32;32;12;não
+Carris;202;Cais Sodré - B. Padre Cruz;Lisboa, Amadora;46;46;13;não
+Carris;203;Restelo-Xabregas;Lisboa;66;66;10;não
+Carris;206;Cais Sodré - Odivelas;Lisboa, Odivelas;55;55;15;sim
+Carris;207;Cais Sodré - Fetais;Lisboa, Loures;45;45;15;não
+Carris;208;Cais Sodré - Estação Oriente;Lisboa;55;55;16;não
+Carris;210;Cais Sodré - Prior Velho;Lisboa, Loures;45;45;11;não
+Carris;22B;Cais Sodré / circulação Príncipe Real;Lisboa;17;17;12;não
+Carris;24E;Pç. Luis Camões - Campolide;Lisboa;12;12;12;não
+Carris;25E;Pç Figueira - Campo Ourique (Prazeres);Lisboa;21;21;11;não
+Carris;26B;Parque Nações Norte - Parque Nações Sul;Lisboa;25;25;14;sim
+Carris;28E;Martim Moniz - Campo Ourique (Prazeres);Lisboa;35;35;11;não
+Carris;29B;C. Comercial Olivais / circulação Encarnação;Lisboa;33;33;19;não
+Carris;31B;ISEL / circulação B. Alfinetes - Bela Vista;Lisboa;34;34;16;não
+Carris;32B;ISEL / circulação Bela Vista - B. Alfinetes;Lisboa;31;30;15;não
+Carris;34B;Olaias / circulação B. Madre Deus;Lisboa;48;48;13;não
+Carris;37B;Cruz da Pedra / circulação Alameda;Lisboa;25;25;10;não
+Carris;40B;Alto Chapeleiro - Lumiar;Lisboa, Loures;29;29;20;não
+Carris;41B;Galinheiras - Qta. Lavadeiras (via Lumiar);Lisboa;23;23;12;não
+Carris;45B;Alta Lisboa - Paço Lumiar;Lisboa;27;27;12;não
+Carris;46B;Entrecampos / circulação R. Murtas;Lisboa;25;25;12;não
+Carris;49B;Estação Roma-Areeiro / circulação Olaias;Lisboa;18;18;11;não
+Carris;51E;Glória - Restauradores / circulação Lg. Carmo;Lisboa;9;9;10;não
+Carris;52B;Sete Rios / circulação Campo Pequeno;Lisboa;23;23;12;não
+Carris;53E;Ascensor Bica;Lisboa;2;2;6;não
+Carris;55B;Carnide (C. Comercial) / circulação B. Padre Cruz Carnide;Lisboa;20;20;13;não
+Carris;58B;Sete Rios / circulação Torres Lisboa;Lisboa;23;23;20;não
+Carris;60B;Sete Rios / circulação B. Calhau - Serafina - Espaço Monsanto;Lisboa;18;18;12;não
+Carris;61B;Bela Flor - B. Liberdade (via Sete Rios);Lisboa;18;18;12;não
+Carris;64B;Campo Ourique / circulação Qta. Loureiro;Lisboa;15;15;10;não
+Carris;65B;Campo Ourique / circulação Rato;Lisboa;17;17;9;não
+Carris;67B;Estrela / circulação Pampulha;Lisboa;24;24;12;não
+Carris;701;Campo Grande (Metro) - Campo Ourique;Lisboa;32;32;13;não
+Carris;702;Marquês Pombal - B. Liberdade;Lisboa;13;13;11;não
+Carris;703;Charneca - B. Sta. Cruz;Lisboa;41;41;13;não
+Carris;705;Estação Oriente - Estação Roma-Areeiro;Lisboa, Loures;26;26;13;não
+Carris;706;Cais Sodré - Estação Sta. Apolónia;Lisboa;30;30;11;não
+Carris;708;Martim Moniz - Sacavém (Urb. Real Forte);Lisboa, Loures;41;41;11;não
+Carris;709;Rossio - Campo Ourique;Lisboa;13;13;11;não
+Carris;711;Sul e Sueste - Alto Damaia;Lisboa, Amadora;31;31;11;não
+Carris;712;Estação Sta. Apolónia - Alcântara Mar;Lisboa;32;32;13;não
+Carris;713;Alameda D. A. Henriques - Estação Campolide;Lisboa;35;35;11;não
+Carris;714;Cais Sodré - Outurela;Lisboa, Oeiras, Amadora;41;41;12;não
+Carris;716;Alameda D. A. Henriques - Benfica;Lisboa;25;25;12;não
+Carris;717;Pç. Chile - Fetais;Lisboa, Loures;41;41;12;não
+Carris;718;ISEL - Estação Roma-Areeiro;Lisboa;32;32;12;não
+Carris;71B;Colégio Militar (Metro) / circulação B. Boavista - B. Sta. Cruz;Lisboa;30;30;14;não
+Carris;720;Picheleira - Alto Sto. Amaro;Lisboa;31;31;15;não
+Carris;722;Restauradores - Portela;Lisboa, Loures;34;34;13;não
+Carris;723;Desterro - Algés;Lisboa;31;31;15;não
+Carris;724;Alcântara - Pontinha;Lisboa, Amadora, Odivelas;28;28;19;não
+Carris;725;Estação Oriente - Prior Velho;Lisboa, Loures;16;16;10;não
+Carris;726;Sapadores - Pontinha Centro;Lisboa, Odivelas;32;32;15;não
+Carris;727;Estação Roma-Areeiro - Restelo;Lisboa;48;48;12;não
+Carris;728;Restelo - Portela;Lisboa, Loures;53;53;11;não
+Carris;729;B. Padre Cruz - Algés;Lisboa, Odivelas;41;41;12;não
+Carris;72B;Colégio Militar (Metro) / circulação B. Sta. Cruz - B. Boavista;Lisboa;31;31;11;não
+Carris;730;Picheleira - Pç. José Fontana;Lisboa;26;26;11;não
+Carris;731;Av. José Malhoa - Sacavém;Lisboa, Loures;37;37;17;sim
+Carris;732;Hosp. Sta. Maria - Caselas;Lisboa;46;46;13;não
+Carris;734;Martim Moniz - Estação Sta. Apolónia;Lisboa;17;17;11;não
+Carris;735;Cais Sodré - Hosp. Sta. Maria;Lisboa;33;33;17;não
+Carris;736;Rossio - Odivelas;Lisboa, Odivelas;31;31;15;não
+Carris;737;Pç. Figueira - Castelo;Lisboa;6;6;9;não
+Carris;738;Estrada Luz - Alto Sto. Amaro;Lisboa;38;38;20;não
+Carris;73B;Centro Congressos / circulação Qta. Jacinto;Lisboa;38;38;19;não
+Carris;742;B. Madre Deus - Pólo Univ. Ajuda;Lisboa;58;58;16;não
+Carris;744;Restauradores - Moscavide;Lisboa;30;30;14;não
+Carris;746;Marquês Pombal - Estação Damaia;Lisboa, Amadora;25;25;15;não
+Carris;747;Campo Grande (Metro) - Pontinha (Metro);Lisboa, Odivelas;22;22;12;não
+Carris;748;Marquês Pombal - Linda-a-Velha;Lisboa, Oeiras, Amadora;11;11;11;não
+Carris;749;Av. Dr. Augusto Castro - Estação Entrecampos;Lisboa;16;16;13;não
+Carris;750;Estação Oriente - Algés;Lisboa, Oeiras, Amadora;41;41;13;não
+Carris;751;Estação Campolide - Linda-a-Velha;Lisboa, Oeiras;33;33;12;não
+Carris;753;Pç. José Fontana - Centro Sul;Lisboa, Almada;9;9;10;não
+Carris;754;Campo Pequeno - Alfragide;Lisboa, Amadora;37;37;15;não
+Carris;755;Poço Bispo - Sete Rios;Lisboa;42;42;17;não
+Carris;756;Olaias - Junqueira;Lisboa;23;23;14;sim
+Carris;758;Cais Sodré - Portas Benfica;Lisboa, Amadora;32;32;15;não
+Carris;759;Restauradores - Estação Oriente;Lisboa;48;48;13;não
+Carris;760;Gomes Freire - Cemitério Ajuda;Lisboa;40;40;17;não
+Carris;763;Lumiar - Colégio Militar (Metro);Lisboa, Odivelas;21;21;17;não
+Carris;764;Cidade Universitária - Damaia Cima;Lisboa, Amadora;32;32;15;não
+Carris;765;Colégio Militar (Metro) - Portas Benfica;Lisboa, Amadora;11;11;15;não
+Carris;767;Campo Mártires Pátria - Reboleira (Metro);Lisboa, Amadora;44;44;14;sim
+Carris;768;Cidade Universitária - B. Padre Cruz;Lisboa;25;25;15;não
+Carris;76B;Boa Hora / circulação Caramão Ajuda;Lisboa;29;29;13;não
+Carris;770;Sete Rios / circulação B. Calhau - Serafina - Espaço Monsanto;Lisboa;18;18;12;não
+Carris;771;Sete Rios - Boa-Hora;Lisboa;24;24;10;não
+Carris;773;Rato - Alcântara;Lisboa;26;26;12;não
+Carris;774;Campo Ourique - Gomes Freire;Lisboa;14;14;11;não
+Carris;776;Algés - Cruz Quebrada;Oeiras;12;12;11;não
+Carris;778;Campo Grande (Metro) - Colégio Militar (Metro);Lisboa;24;24;11;não
+Carris;781;Cais Sodré - Prior Velho;Lisboa, Loures;30;30;11;não
+Carris;782;Cais Sodré - Moscavide;Lisboa, Loures;22;22;17;não
+Carris;783;Amoreiras - Prior Velho;Lisboa, Loures;31;31;15;não
+Carris;793;Marvila - Estação Roma-Areeiro;Lisboa;29;29;19;não
+Carris;794;Sul e Sueste - Estação Oriente;Lisboa;38;38;16;não
+Carris;796;Campo Grande (Metro) - Galinheiras;Lisboa;17;17;16;sim
+Carris;797;Alameda D. A. Henriques - Sapadores;Lisboa;11;11;10;não
+Carris;798;Campo Grande (Metro) - Galinheiras;Lisboa;24;24;12;não
+Carris;799;Colégio Militar (Metro) - Alfragide Norte;Amadora, Lisboa;24;24;15;não
+Carris;79B;Algés / circulação Caselas;Lisboa, Oeiras;41;41;15;não
+MobiCascais;1;Parede - CascaiShopping;Cascais;22;22;13;sim
+MobiCascais;2;Cascais - Chesol - Charneca - Malveira - Murches - Cascais;Cascais;71;71;11;não
+MobiCascais;3;CascaiShopping - Torre - CascaiShopping;Cascais;42;42;11;não
+MobiCascais;4;Cascais - Torre - Cascais;Cascais;21;21;12;não
+MobiCascais;5;Cascais - Qta da Marinha - Guincho -Cascais;Cascais;64;64;13;não
+MobiCascais;6;Cascais - Estoril;Cascais;46;46;10;sim
+MobiCascais;7;Cascais - Estoril;Cascais;33;33;9;sim
+MobiCascais;8;Cascais - Alvide - Cascais;Cascais;19;19;14;não
+MobiCascais;9;Cascais - Pampilheira - Santana - Cascais;Cascais;33;33;9;não
+MobiCascais;10;GD Malveira - CascaiShopping Interface;Cascais;35;35;13;não
+MobiCascais;11;Cascais - Estoril;Cascais;42;42;10;sim
+MobiCascais;12;Cascais - Estoril;Cascais;25;25;9;sim
+MobiCascais;13;Cascais - Estoril;Cascais;60;60;11;sim
+MobiCascais;14;Cascais - Murches - Malveira - Charneca - Chesol - Cascais;Cascais;71;71;11;não
+MobiCascais;15;Cascais - Guincho - Qta Marinha - Cascais;Cascais;64;64;12;não
+MobiCascais;16;E. Leclerc - Campus;Cascais;7;7;22;sim
+MobiCascais;17;Cascais - Linhó;Cascais;24;24;11;sim
+MobiCascais;18;Cascais - Linhó;Cascais;21;21;10;sim
+MobiCascais;19;Estoril - Galiza - SJ Estoril - Alapraia - Pau Gordo - Estoril;Cascais;44;44;11;sim
+MobiCascais;20;Estoril - Linhó;Cascais;30;30;9;sim
+MobiCascais;21;Carcavelos - Talaíde;Cascais;28;28;14;sim
+MobiCascais;22;Carcavelos - Cascais;Cascais;66;66;11;sim
+MobiCascais;23;Talaíde - Estoril;Cascais;38;38;10;sim
+MobiCascais;24;Carcavelos - Manique;Cascais;35;35;9;sim
+MobiCascais;25;Parede - Carcavelos - Sassoeiros - Zambujal - Parede;Cascais;42;42;10;sim
+MobiCascais;26;Parede - Matarraque - Parede;Cascais;30;30;9;não
+MobiCascais;27;Cascais - Cascais;Cascais;20;20;8;não
+MobiCascais;28;Malveira - CascaiShopping Interface;Cascais;26;26;10;não
+MobiCascais;29;SJ Estoril - CascaiShopping Interface;Cascais;14;14;9;não
+MobiCascais;30;Parede - Abóboda;Cascais;23;23;9;sim
+MobiCascais;31;Carcavelos - Hospital de Cascais;Cascais;39;39;10;sim
+MobiCascais;32;Parede - Trajouce;Cascais;37;37;11;sim
+MobiCascais;33;E.Leclerc - Sassoeiros - Tires - E.Leclerc;Cascais, Oeiras;27;27;13;não
+MobiCascais;34;Cascais - Rua dos Cedros;Cascais;17;17;11;sim
+MobiCascais;35;Trajouce - Carcavelos;Cascais;24;24;13;não
+MobiCascais;36;Trajouce - Carcavelos;Cascais;31;31;10;sim
+MobiCascais;37;Circular SDR;Cascais;23;23;9;não
+MobiCascais;38;Estoril - CascaiShopping;Cascais;16;16;11;sim
+MobiCascais;39;Cascais (Terminal) - S. J. Estoril (Estação);Cascais;36;36;14;não
+MobiCascais;40;Hospital - Malveira - Hospital;Cascais;26;26;10;não
+MobiCascais;41;Circular Carcavelos;Cascais;22;22;9;não
+MobiCascais;42;Conceição da Abóboda - ES Carcavelos;Cascais;16;16;10;não
+MobiCascais;43;Cascais - Guincho - Cascais;Cascais;10;10;8;não
+MobiCascais;44;Cascais - Quinta do Pisão;Cascais;5;5;7;sim
+MobiCascais;45;Malveira da Serra Circular;Cascais;70;70;12;não
+MobiCascais;46;S. Pedro do Estoril (Escolar);Cascais;25;25;12;não
+TCB;1;Terminal Fluvial (Circulação);Barreiro, Moita;33;33;12;não
+TCB;2;Terminal Fluvial (Circulação);Barreiro, Moita;31;31;5;não
+TCB;3;Cidade Sol-Terminal;Barreiro;22;22;5;não
+TCB;4;Cidade Sol-Terminal;Barreiro;10;10;5;sim
+TCB;6;Lavradio-Coina;Barreiro, Seixal;27;27;16;não
+TCB;7;Praceta Barra-a-Barra-Terminal;Barreiro;20;20;5;não
+TCB;8;Terminal-QVBB;Barreiro, Moita;8;8;4;não
+TCB;9;Coina-Praça da Amizade;Barreiro, Seixal, Sesimbra;51;51;9;sim
+TCB;10;Coina-Fontaínhas;Barreiro, Seixal, Moita;23;23;10;sim
+TCB;11;Praceta Barra-a-Barra-Escola Alfredo da Silva;Barreiro;17;17;5;não
+TCB;14;Terminal;Barreiro, Moita;33;33;8;não
+TCB;15;Terminal;Barreiro, Moita;33;33;7;não
+TCB;16;Estação de Coina-Terminal (via Penalva);Barreiro, Seixal, Sesimbra;45;45;10;sim
+TCB;17;Cidade Sol-Escola Alfredo da Silva;Barreiro;19;19;6;não
+TCB;18;Cabeço Verde-Escola Alfredo da Silva (via Hospital);Barreiro, Moita;30;30;4;não
+TCB;37;Terminal-Cidade Sol Cruzamento;Barreiro, Moita;36;36;13;não
+TCB;71;Terminal;Barreiro, Moita;46;46;12;não
+TCB;149;Terminal;Barreiro, Moita;38;38;12;não
+TCB;150;Terminal;Barreiro, Moita;37;37;12;não
+TCB;318;Terminal-Cabeço Verde;Barreiro, Moita;32;32;12;não
