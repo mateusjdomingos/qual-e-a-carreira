@@ -83,4 +83,6 @@ Se um percurso estiver errado ou desatualizado, [abre um issue](https://github.c
 
 ---
 
+Criado por [mateusjdomingos](https://github.com/mateusjdomingos).
+
 Projeto pessoal e independente, sem ligação à Carris, à Carris Metropolitana, à MobiCascais, aos TCB ou à TML.
