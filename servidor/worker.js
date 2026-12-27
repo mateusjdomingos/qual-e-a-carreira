@@ -5,6 +5,8 @@ const ORIGENS = ['https://mateusjdomingos.github.io'];
 const BASE = [100, 150, 250];
 const CUSTO = [[15, 25, 35], [20, 35, 50], [30, 50, 70]];
 const MAX_DIA = 5000;
+// Parte dos pontos conforme a percentagem de percurso em comum com a linha certa
+const parte = p => p >= 95 ? 1 : p >= 85 ? 0.75 : p >= 70 ? 0.5 : 0;
 
 let linhas = null, linhasEm = 0, tabela = false;
 const memo = {};
@@ -71,7 +73,10 @@ export default {
       for (let i = 0; i < 5; i++) {
         const x = b.res[i], l = L[i]; if (!x || x.l !== l[0] + l[1]) return R(409, { erro: 'As linhas do jogo mudaram. Recarrega a página.' });
         const h = Math.max(0, Math.min(3, x.h | 0)), s = Math.max(0, Math.min(30, x.s | 0)); dicas += h;
-        if (typeof x.k === 'string' && (x.k === l[1] || l[3].includes(x.k))) { certas++; pts += BASE[l[2]] - CUSTO[l[2]].slice(0, h).reduce((a, c) => a + c, 0) + s * 2; }
+        if (typeof x.k !== 'string') continue;
+        const f = x.k === l[1] || l[3].includes(x.k) ? 1 : parte(Object.hasOwn(l[4] || {}, x.k) ? l[4][x.k] : 0);
+        if (f === 1) certas++;
+        pts += Math.round((BASE[l[2]] - CUSTO[l[2]].slice(0, h).reduce((a, c) => a + c, 0) + s * 2) * f);
       }
       if (await env.DB.prepare('SELECT COUNT(*) n FROM resultados WHERE dia=?').bind(dia).first('n') >= MAX_DIA) return R(429, { erro: 'A tabela de hoje está cheia.' });
       await env.DB.prepare('INSERT OR IGNORE INTO resultados (dia,id,nome,pts,certas,dicas,ts) VALUES (?,?,?,?,?,?,?)').bind(dia, id, nome, pts, certas, dicas, Date.now()).run();
