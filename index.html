@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--y:#ffd400;--k:#17171a;--paper:light-dark(#fff,#222226);--ink:light-dark(#17171a,#f4f3ee);--soft:light-dark(#5a5a60,#b9b8b2);--line:light-dark(#d5d3cb,#45454c);
---water:light-dark(#8ccbe6,#12303f);--land:light-dark(#f6f3ea,#2b2c31);--out:light-dark(#e4e0d3,#232429);--r0:light-dark(#dcd6c6,#3c3d44);--r1:light-dark(#c4bca6,#50515a);--r2:light-dark(#a89e84,#6a6b75);--lim:light-dark(#b3a98f,#5a5b66);--lab:light-dark(#4c473a,#c9c6bb);--sea:light-dark(#2c7698,#6fa9c4);--route:light-dark(#d9003c,#ff4d70);--other:light-dark(#3558d4,#8ba4ff);--ok:light-dark(#0b7a3e,#5fd08f);--bad:light-dark(#c0002f,#ff7b93)}
+--water:light-dark(#8ccbe6,#12303f);--land:light-dark(#f6f3ea,#2b2c31);--out:light-dark(#e4e0d3,#232429);--r0:light-dark(#dcd6c6,#3c3d44);--r1:light-dark(#c4bca6,#50515a);--r2:light-dark(#a89e84,#6a6b75);--lim:light-dark(#b3a98f,#5a5b66);--lab:light-dark(#4c473a,#c9c6bb);--sea:light-dark(#2c7698,#6fa9c4);--route:light-dark(#17171a,#ffffff);--other:light-dark(#3558d4,#8ba4ff);--ok:light-dark(#0b7a3e,#5fd08f);--bad:light-dark(#c0002f,#ff7b93)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%}body{margin:0;background:var(--water);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow:hidden}
@@ -60,14 +60,15 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 <p id="stats"></p>
 <details><summary>Como se joga</summary>
 <p>Tens um só palpite por linha. Um número que não existe não conta como erro.</p>
-<p>Uma linha fácil vale 100 pontos, uma média 150 e uma difícil 250. Cada segundo que sobra vale mais 2. A dica mostra o operador, os concelhos e o início do número, e corta os pontos da linha para metade.</p>
+<p>Uma linha fácil vale 100 pontos, uma média 150 e uma difícil 250. Cada segundo que sobra vale mais 2. </p>
+<p>Podes pedir três dicas. A primeira mostra a cor oficial e o operador. A segunda dá os concelhos, o comprimento e um dos terminais. A terceira dá o outro terminal e um algarismo do número. Cada dica tira 25 pontos numa linha fácil, 35 numa média e 50 numa difícil.</p>
 <p>A partida sem fim acaba ao terceiro erro. O desafio de hoje é igual para toda a gente e muda à meia-noite.</p>
 <p>A dificuldade vem da frequência: as linhas com mais viagens são as fáceis. Os elétricos também contam como fáceis e as carreiras de bairro da Carris como difíceis. Se escolheres concelhos, a dificuldade passa a comparar só as linhas dessa zona.</p>
 <p>Uma linha pertence a um concelho se tiver lá pelo menos uma paragem.</p>
 <p>Se duas linhas fizerem praticamente o mesmo percurso, qualquer dos números conta.</p></details>
 <details><summary>Sobre os dados</summary>
 <p>Horários em vigor em dezembro de 2026. Percursos da Carris Metropolitana (CC BY 4.0), da Carris e, através da TML, da MobiCascais e dos TCB. Limites dos concelhos: CAOP, Direção-Geral do Território.</p>
-<p>Ficam de fora as linhas com muito poucas viagens por ano, como as escolares. De cada linha mostra-se a variante com mais viagens, num só sentido. Todos os traçados foram verificados contra as paragens oficiais. As ruas do mapa são as que têm autocarros.</p>
+<p>Ficam de fora as linhas com muito poucas viagens por ano, como as escolares. As cores são as que cada operador usa nas suas linhas; a MobiCascais e os TCB aparecem com a cor da própria operadora. De cada linha mostra-se a variante com mais viagens, num só sentido. Todos os traçados foram verificados contra as paragens oficiais. As ruas do mapa são as que têm autocarros.</p>
 <p>Projeto independente, sem ligação a qualquer operador nem à TML.</p></details>
 </main>
 
@@ -77,7 +78,7 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 .clock{background:var(--k);color:var(--y);font-size:40px;line-height:1;font-weight:700;padding:8px 18px 10px;border-radius:6px;font-variant-numeric:tabular-nums;min-width:92px;text-align:center}.clock.low{background:#d9003c;color:#fff}
 .dock{position:fixed;left:50%;bottom:calc(28px + var(--kb,0px));transform:translateX(-50%);width:min(560px,calc(100% - 24px));background:var(--y);color:#17171a;border-radius:10px;padding:14px;display:grid;gap:10px}
 .dock .row input{font:700 26px "Barlow Condensed",sans-serif;min-height:56px;text-transform:uppercase}.dock .row input::placeholder{text-transform:none;font:500 17px Barlow,sans-serif;color:#5a5a60}.dock .row button{min-height:56px;background:#17171a;color:#fff;font-size:22px}
-#sug{display:flex;gap:6px;overflow-x:auto}#sug:empty{display:none}#sug button{flex:none;background:#fff;color:#17171a}#sug small{font:500 13px Barlow,sans-serif;margin-left:6px;color:#5a5a60}
+#sug{display:flex;gap:6px;overflow-x:auto}#sug:empty,#hl:empty{display:none}#hl{display:grid;gap:4px;font-size:15px;line-height:1.35;font-weight:500}#hl p{margin:0}#hl i{display:inline-block;width:34px;height:14px;border-radius:4px;border:2px solid #17171a;vertical-align:-2px;margin-right:8px}#sug button{flex:none;background:#fff;color:#17171a}#sug small{font:500 13px Barlow,sans-serif;margin-left:6px;color:#5a5a60}
 .under{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;font-weight:500}.under button{background:none;color:#17171a;border:2px solid #17171a;min-height:44px;font-size:17px;flex:none}
 .card{background:var(--paper);color:var(--ink)}.top{display:flex;gap:14px;align-items:center}.num{background:var(--y);color:#17171a;font-size:42px;line-height:1;font-weight:700;padding:8px 14px 10px;border-radius:6px;flex:none}
 .top b{display:block;font-size:17px;line-height:1.25}.top span{font-size:15px;color:var(--soft)}.verd{font-weight:600}.verd.ok{color:var(--ok)}.verd.no{color:var(--bad)}.card .go{background:var(--ink);color:var(--paper)}
@@ -85,13 +86,13 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 </style>
 <section id="play" hidden>
 <header><button class="pill" id="quit">Sair</button><div class="clock" id="clock" role="timer">30</div><div class="pill"><span id="rd"></span><span id="pts"></span></div></header>
-<form class="dock" id="ask"><div id="sug"></div><div class="row"><input id="g" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Número da linha" placeholder="Que linha é esta?"><button>Adivinhar</button></div><div class="under"><span id="hint" role="status"></span><button type="button" id="hb">Dica</button></div></form>
+<form class="dock" id="ask"><div id="hl" role="log" aria-label="Dicas"></div><div id="sug"></div><div class="row"><input id="g" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Número da linha" placeholder="Que linha é esta?"><button>Adivinhar</button></div><div class="under"><span id="hint" role="status"></span><button type="button" id="hb">Dica</button></div></form>
 <div class="dock card" id="rev" hidden><div class="verd" id="v" role="status"></div><div class="top"><div class="num" id="rn"></div><div><b id="rt"></b><span id="ri"></span></div></div><button class="go" id="next">Seguinte</button></div>
 </section>
 
 <style>
 #end .tot{font:700 76px/1 "Barlow Condensed",sans-serif}#lst{display:grid;gap:4px}#lst button{display:grid;grid-template-columns:74px 1fr auto;gap:10px;align-items:center;text-align:left;background:#fff;color:#17171a;padding:6px 10px;font:500 15px/1.25 Barlow,sans-serif}#lst button b{font:700 23px "Barlow Condensed",sans-serif}#lst .no{color:#c0002f}#lst .ok{color:#0b7a3e}#lst i{font-style:normal;font-weight:600}
-#find{gap:12px}#q{flex:none}#res{display:grid;gap:4px;align-content:start}#res button{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;text-align:left;background:#fff;color:#17171a;padding:6px 10px;font:500 15px/1.25 Barlow,sans-serif}#res b{font:700 23px "Barlow Condensed",sans-serif}#res button[aria-pressed=true]{background:#17171a;color:#fff}#res small{display:block;font-size:13px;opacity:.8}
+#lst b,#res b{border-radius:5px;text-align:center;padding:4px 3px;line-height:1.1}#find{gap:12px}#q{flex:none}#res{display:grid;gap:4px;align-content:start}#res button{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;text-align:left;background:#fff;color:#17171a;padding:6px 10px;font:500 15px/1.25 Barlow,sans-serif}#res b{font:700 23px "Barlow Condensed",sans-serif}#res button[aria-pressed=true]{background:#17171a;color:#fff}#res small{display:block;font-size:13px;opacity:.8}
 </style>
 <section id="end" class="side" hidden><h1 id="eh"></h1><div class="tot" id="et"></div><p id="ep"></p><div id="lst"></div>
 <button class="big" id="copy"><span>Desafiar amigos</span><small id="cs">Copiar resultado</small></button><textarea id="ct" hidden readonly rows="5" aria-label="Texto para partilhar"></textarea>
@@ -100,7 +101,11 @@ fieldset{border:0;padding:0;margin:0}legend{padding:0 0 4px;font-weight:600;font
 
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),KX=86800,OX=-9.1*KX,CW=360*KX,MY=la=>-Math.log(Math.tan(Math.PI/4+la*Math.PI/360))*CW/(2*Math.PI),OY=MY(38.72);
-const OP={CM:'Carris Metropolitana',CA:'Carris',MC:'MobiCascais',TC:'TCB'},DF=['Fácil','Média','Difícil'],BASE=[100,150,250],calmMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const OP={CM:'Carris Metropolitana',CA:'Carris',MC:'MobiCascais',TC:'TCB'},LIV={CM:'#fdb71a',CA:'#ffdc00',MC:'#31bcad',TC:'#97d700'},DF=['Fácil','Média','Difícil'],BASE=[100,150,250],
+/* pontos que cada dica tira: fácil, média, difícil */
+CUSTO=[25,35,50],
+COR={'#C61D23':'vermelha, linha Longa','#3D85C6':'azul, linha Próxima','#FDB71A':'amarela, linha Rápida','#BB3E96':'rosa, linha Inter-regional','#0C807E':'verde-azulada, linha Mar','#2A9057':'verde','#00AEEF':'azul','#8C8C99':'cinzenta','#EC008C':'rosa','#ED1C24':'vermelha','#F7941E':'laranja','#FFDC00':'amarela','#2FB61E':'verde-lima','#091B7D':'azul-escura','#31BCAD':'azul-turquesa, a cor da operadora','#97D700':'verde, a cor da operadora'},
+tinta=h=>{const v=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return v[0]*.3+v[1]*.59+v[2]*.11>150?'#17171a':'#fff'},chapa=l=>`background:${l.hx};color:${tinta(l.hx)}`,calmMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('carreira.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('carreira.'+k,JSON.stringify(v))}catch{}}};
 const dec=s=>{let i=0,a=0,b=0,o=[];const n=()=>{let r=0,h=0,c;do{c=s.charCodeAt(i++)-63;r|=(c&31)<<h;h+=5}while(c>=32);return r&1?~(r>>1):r>>1};while(i<s.length){a+=n();b+=n();o.push([b/1e5*KX-OX,MY(a/1e5)-OY])}return o};
 const pathOf=(ls,close)=>{const p=new Path2D();for(const l of ls){l.forEach((q,i)=>i?p.lineTo(q[0],q[1]):p.moveTo(q[0],q[1]));if(close)p.closePath()}return p};
@@ -129,13 +134,13 @@ for(const[t,la,lo]of[['Oceano Atlântico',38.56,-9.42],['Tejo',38.70,-9.065],['E
 for(const p of M.pl){if(p[3]==1&&z<.016||p[3]==2&&z<.034)continue;put(p[0],...P(p.q),p[3]==0?'600 '+(p[0]=='Lisboa'?19:16)+'px Barlow,sans-serif':(p[3]==1?'500 14px':'500 13px')+' Barlow,sans-serif',col.lab,1)}}
 const lens=l=>{if(!l.len){let a=0;l.len=l.pts.map((q,i)=>i?a+=Math.hypot(q[0]-l.pts[i-1][0],q[1]-l.pts[i-1][1]):0);l.tot=a}return l};
 const at=(l,d)=>{let a=1,b=l.pts.length-1;while(a<b){const m=a+b>>1;l.len[m]<d?a=m+1:b=m}const p=l.pts[a-1],q=l.pts[a],u=(d-l.len[a-1])/((l.len[a]-l.len[a-1])||1);return{i:a,x:p[0]+(q[0]-p[0])*u,y:p[1]+(q[1]-p[1])*u,r:Math.atan2(q[1]-p[1],q[0]-p[0])}};
-function bus(x,y,r){const c=ox;c.save();c.translate(x,y);c.rotate(r);const rr=(a,b,w,h,q,f)=>{c.fillStyle=f;c.beginPath();c.roundRect(a,b,w,h,q);c.fill()};rr(-15,-7,32,16,4,'#0005');rr(-17,-8,34,16,4,'#17171a');rr(-16,-7,32,14,3.5,'#ffd400');rr(9,-6,5,12,2,'#23404d');rr(-15,-5.5,2.5,11,1,'#23404d');rr(-9,-4,6,8,1.5,'#fff');rr(0,-4,6,8,1.5,'#fff');rr(14.5,-6,2,3,1,'#fff');rr(14.5,3,2,3,1,'#fff');c.restore()}
+function bus(x,y,r,f='#ffd400'){const c=ox;c.save();c.translate(x,y);c.rotate(r);const rr=(a,b,w,h,q,f)=>{c.fillStyle=f;c.beginPath();c.roundRect(a,b,w,h,q);c.fill()};rr(-15,-7,32,16,4,'#0005');rr(-17,-8,34,16,4,'#17171a');rr(-16,-7,32,14,3.5,f);rr(9,-6,5,12,2,'#23404d');rr(-15,-5.5,2.5,11,1,'#23404d');rr(-9,-4,6,8,1.5,'#fff');rr(0,-4,6,8,1.5,'#fff');rr(14.5,-6,2,3,1,'#fff');rr(14.5,3,2,3,1,'#fff');c.restore()}
 function drawOver(now){const c=ox;c.setTransform(D,0,0,D,0,0);c.clearRect(0,0,W,H);c.lineJoin=c.lineCap='round';let busy=false;
 for(const s of shows){const l=lens(s.l);s.t0??=now;const k=calmMotion||s.still?1:Math.min(1,(now-s.t0)/s.ms),e=k<.5?2*k*k:1-2*(1-k)*(1-k),h=at(l,Math.max(.01,l.tot*e));if(k<1)busy=true;
 const go=()=>{c.beginPath();for(let i=0;i<h.i;i++){const q=P(l.pts[i]);i?c.lineTo(...q):c.moveTo(...q)}c.lineTo(...P([h.x,h.y]))};
-go();c.setLineDash([]);c.strokeStyle=col.paper;c.lineWidth=s.w+4;c.stroke();go();if(s.dash)c.setLineDash([2,9]);c.strokeStyle=col[s.c];c.lineWidth=s.w;c.stroke();c.setLineDash([]);
-if(s.ends)for(const q of[l.pts[0],k==1?l.pts[l.pts.length-1]:null])if(q){const[x,y]=P(q);c.beginPath();c.arc(x,y,7,0,7);c.fillStyle=col.paper;c.fill();c.lineWidth=4;c.strokeStyle=col[s.c];c.stroke()}
-if(s.bus&&!calmMotion){let b=h;if(k==1){busy=true;const run=Math.max(9000,l.tot*.9),u=((now-s.t0-s.ms)/run)%2;b=at(l,Math.max(.01,l.tot*(u<1?1-u:u-1)));if(u<1)b.r+=Math.PI}bus(...P([b.x,b.y]),b.r)}}return busy}
+const own=col[s.c],K=own||s.c;go();c.setLineDash([]);c.strokeStyle=own?col.paper:'#17171a';c.lineWidth=s.w+(own?4:3.5);c.stroke();go();if(s.dash){c.strokeStyle='#fff';c.lineWidth=s.w;c.stroke();c.setLineDash([2,9])}c.strokeStyle=K;c.lineWidth=s.w;c.stroke();c.setLineDash([]);
+if(s.ends)for(const q of[l.pts[0],k==1?l.pts[l.pts.length-1]:null])if(q){const[x,y]=P(q);c.beginPath();c.arc(x,y,7,0,7);c.fillStyle=own?col.paper:'#fff';c.fill();c.lineWidth=4;c.strokeStyle=own?K:'#17171a';c.stroke()}
+if(s.bus&&!calmMotion){let b=h;if(k==1){busy=true;const run=Math.max(9000,l.tot*.9),u=((now-s.t0-s.ms)/run)%2;b=at(l,Math.max(.01,l.tot*(u<1?1-u:u-1)));if(u<1)b.r+=Math.PI}bus(...P([b.x,b.y]),b.r,s.bus)}}return busy}
 let was=true;function frame(now){if(anim){const k=Math.min(1,(now-anim.t)/anim.ms),e=1-(1-k)**3;V={x:anim.a.x+(anim.b.x-anim.a.x)*e,y:anim.a.y+(anim.b.y-anim.a.y)*e,s:anim.a.s*(anim.b.s/anim.a.s)**e};dirty=true;if(k==1)anim=null}
 const d=dirty;if(d){drawBase();dirty=false}if(d||was)was=drawOver(now);requestAnimationFrame(frame)}
 const paint=()=>{was=true};
@@ -151,7 +156,7 @@ const[a,b]=$('zoom').children;a.onclick=()=>zoomAt(1.6);b.onclick=()=>zoomAt(1/1
 
 /* ecrãs */
 const view=v=>{for(const i of['home','play','end','find'])$(i).hidden=i!=v;if(v=='home'){sel.clear();for(const n of G?.keep||pf.con||[])sel.add(n);sync();idle()}};
-const idle=(ms=0)=>{if(!L.length)return;const pl=poolOf(opNow(),[...sel]),e0=pl.filter(l=>l.km>5),e1=e0.filter(l=>l.df==0),e=e1.length>2?e1:e0.length?e0:pl.length?pl:L,c=['route','other','route'];shows=[0,1,2].map(i=>({l:e[Math.random()*e.length|0],c:c[i],w:5,ms:4000,bus:1}));fit(sel.size&&M?M.con.filter(m=>sel.has(m.n)).map(m=>({pts:m.pts})):shows.map(s=>s.l),ms);paint();const s=store.get('stats',{n:0,ok:0,best:0,run:0});$('stats').textContent=s.n?`Já acertaste ${s.ok} de ${s.n} linhas. Melhor partida: ${s.best} pontos. Maior sequência: ${s.run}.`:'';const d=store.get('dia',{});$('dinfo').textContent=d.k==today()?`Feito: ${d.pts} pontos`:'5 linhas, iguais para todos'};
+const idle=(ms=0)=>{if(!L.length)return;const pl=poolOf(opNow(),[...sel]),e0=pl.filter(l=>l.km>5),e1=e0.filter(l=>l.df==0),e=e0.length?e0:pl.length?pl:L,mix=[...e].sort(()=>Math.random()-.5),pick=[],near=(a,b)=>{const p=a.pts[a.pts.length>>1],q=b.pts[b.pts.length>>1];return Math.hypot(p[0]-q[0],p[1]-q[1])<3500};for(const ok of[l=>!pick.some(x=>x.hx==l.hx||near(x,l)),l=>!pick.some(x=>x.hx==l.hx)||pick.length<3])for(const l of mix)if(pick.length<6&&!pick.includes(l)&&ok(l))pick.push(l);shows=pick.map(l=>({l,c:l.hx,w:5,ms:4000,bus:LIV[l.o]}));fit(sel.size&&M?M.con.filter(m=>sel.has(m.n)).map(m=>({pts:m.pts})):shows.map(s=>s.l),ms);paint();const s=store.get('stats',{n:0,ok:0,best:0,run:0});$('stats').textContent=s.n?`Já acertaste ${s.ok} de ${s.n} linhas. Melhor partida: ${s.best} pontos. Maior sequência: ${s.run}.`:'';const d=store.get('dia',{});$('dinfo').textContent=d.k==today()?`Feito: ${d.pts} pontos`:'5 linhas, iguais para todos'};
 const today=()=>{const d=new Date();return`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,0)}${String(d.getDate()).padStart(2,0)}`};
 const seg=(id,n,o,v)=>{$(id).innerHTML=o.map(([k,t])=>`<label><input type="radio" id="${n}-${k}" name="${n}" value="${k}"${k==v?' checked':''}><span>${t}</span></label>`).join('')};
 const pf=store.get('pref',{op:'t',df:'m',md:'5'});
@@ -173,31 +178,35 @@ let G=null,tick=0;
 function start(c){const[md,df,op,seed,zm]=c.split('-'),cs=zm?unmask(zm):[],r=rng(hash(c)),pool=poolOf(op,cs),dm=new Map();sel.clear();cs.forEach(n=>sel.add(n));if(cs.length)[...pool].sort((a,b)=>b.fr-a.fr||a.i-b.i).forEach((l,i,a)=>dm.set(l,i<a.length*.3?0:i<a.length*.65?1:2));const dif=l=>dm.get(l)??l.df;let plan=null;if(md=='d'){plan=[0,0,1,1,2];for(let i=4;i>0;i--){const j=r()*(i+1)|0;[plan[i],plan[j]]=[plan[j],plan[i]]}}
 const used=new Set();G={c,md,n:md=='x'?Infinity:md=='d'?5:+md,i:-1,pts:0,run:0,miss:0,log:[],calm:$('calm').checked&&md!='d',pool,cs,dif,pick(i){const x=r();let d=plan?plan[i]:df!='m'?+df:x<.4?0:x<.8?1:2,q=pool.filter(l=>dif(l)==d&&!used.has(l));if(!q.length)q=pool.filter(l=>!used.has(l));if(!q.length){used.clear();q=pool}const l=q[r()*q.length|0];used.add(l);return l}};
 view('play');round()}
-function round(){G.i++;const l=G.l=G.pick(G.i);G.hint=false;G.open=true;$('rev').hidden=true;$('ask').hidden=false;$('g').value='';$('sug').innerHTML='';G.d=G.dif(l);$('hint').textContent=DF[G.d]+', '+BASE[G.d]+' pontos';$('hb').hidden=false;
+function round(){G.i++;const l=G.l=G.pick(G.i);G.hint=0;$('hl').innerHTML='';G.open=true;$('rev').hidden=true;$('ask').hidden=false;$('g').value='';$('sug').innerHTML='';G.d=G.dif(l);vale();$('hb').hidden=false;
 $('rd').textContent=G.md=='x'?`Linha ${G.i+1}, erros ${G.miss}/3`:`${G.i+1} de ${G.n}`;$('pts').textContent=G.pts+' pts';
-shows=[{l,c:'route',w:6,ms:2200,ends:1,bus:1}];fit([l]);paint();G.end=performance.now()+30000+(calmMotion?0:1500);$('clock').hidden=G.calm;clearInterval(tick);if(!G.calm){tock();tick=setInterval(tock,200)}if(matchMedia('(pointer:fine)').matches)$('g').focus()}
+shows=[{l,c:'route',w:6,ms:2200,ends:1,bus:'#ffd400'}];fit([l]);paint();G.end=performance.now()+30000+(calmMotion?0:1500);$('clock').hidden=G.calm;clearInterval(tick);if(!G.calm){tock();tick=setInterval(tock,200)}if(matchMedia('(pointer:fine)').matches)$('g').focus()}
 const left=()=>Math.max(0,Math.min(30,Math.ceil((G.end-performance.now())/1000)));
 function tock(){const s=left();$('clock').textContent=s;$('clock').classList.toggle('low',s<=5);if(!s)done(null)}
 const norm=s=>s.trim().toUpperCase().replace(/^TCB\s*/,'').replace(/\s/g,'');
 const same=(a,k)=>a.k==k||a.tw.includes(k);
-function done(k){if(!G.open)return;G.open=false;clearInterval(tick);const l=G.l,ok=k!=null&&same(l,k),p=ok?Math.round(BASE[G.d]/(G.hint?2:1))+(G.calm?0:left()*2):0;G.pts+=p;G.run=ok?G.run+1:0;if(!ok)G.miss++;G.log.push({l,ok,k,p});
+function done(k){if(!G.open)return;G.open=false;clearInterval(tick);const l=G.l,ok=k!=null&&same(l,k),p=ok?BASE[G.d]-G.hint*CUSTO[G.d]+(G.calm?0:left()*2):0;G.pts+=p;G.run=ok?G.run+1:0;if(!ok)G.miss++;G.log.push({l,ok,k,p});
 const s=store.get('stats',{n:0,ok:0,best:0,run:0});s.n++;if(ok)s.ok++;s.run=Math.max(s.run,G.run);store.set('stats',s);
 const over=G.i+1>=G.n||G.md=='x'&&G.miss>=3;G.over=over;$('ask').hidden=true;$('rev').hidden=false;$('v').className='verd '+(ok?'ok':'no');
 const w=k&&!ok?L.filter(x=>x.k==k&&G.pool.includes(x)).sort((a,b)=>(b.o==l.o)-(a.o==l.o))[0]:null;
-$('v').textContent=ok?`Certo! +${p} pontos${G.run>1?`, ${G.run} seguidas`:''}${l.k!=k?` (a ${k} faz quase o mesmo percurso)`:''}`:k?`Não é a ${k}. O teu palpite está a azul tracejado.`:'Acabou o tempo.';
-card(l);$('pts').textContent=G.pts+' pts';$('next').textContent=over?'Ver resultado':'Seguinte';shows=[...(w?[{l:w,c:'other',w:4,ms:900,dash:1}]:[]),{l,c:'route',w:6,ms:1,still:1,ends:1}];fit(w?[l,w]:[l]);paint();$('next').focus({preventScroll:true})}
+$('v').textContent=ok?`Certo! +${p} pontos${G.run>1?`, ${G.run} seguidas`:''}${l.k!=k?` (a ${k} faz quase o mesmo percurso)`:''}`:k?`Não é a ${k}. O teu palpite está a tracejado.`:'Acabou o tempo.';
+card(l);$('pts').textContent=G.pts+' pts';$('next').textContent=over?'Ver resultado':'Seguinte';shows=[...(w?[{l:w,c:w.hx,w:5,ms:900,dash:1}]:[]),{l,c:l.hx,w:6,ms:1,still:1,ends:1}];fit(w?[l,w]:[l]);paint();$('next').focus({preventScroll:true})}
 const info=l=>[OP[l.o],l.mu.join(', '),(l.st?l.st+' paragens, ':'')+l.km.toLocaleString('pt-PT')+' km'].filter(Boolean).join('. ');
-const card=l=>{$('rn').textContent=l.k;$('rt').textContent=l.n;$('ri').textContent=info(l)};
+const card=l=>{$('rn').textContent=l.k;$('rn').style.cssText=chapa(l);$('rt').textContent=l.n;$('ri').textContent=info(l)};
 $('ask').onsubmit=e=>{e.preventDefault();const k=norm($('g').value);if(!k)return;if(!G.pool.some(l=>l.k==k)){$('hint').textContent=`A linha ${k} não está neste jogo. Tenta outro número.`;$('g').select();return}done(k)};
 $('g').oninput=()=>{const k=norm($('g').value),m=k?G.pool.filter(l=>l.k.startsWith(k)).sort((a,b)=>a.k.length-b.k.length).slice(0,10):[];$('sug').innerHTML=m.map(l=>`<button type="button" data-k="${esc(l.k)}">${esc(l.k)}<small>${esc(OP[l.o])}</small></button>`).join('')};
 $('sug').onclick=e=>{const b=e.target.closest('button');if(b){$('g').value=b.dataset.k;$('sug').innerHTML='';$('g').focus()}};
-$('hb').onclick=()=>{G.hint=true;$('hb').hidden=true;const l=G.l,n=l.k.length>3?2:1;$('hint').textContent=`${OP[l.o]}: ${l.mu.join(', ')}. Número ${l.k.slice(0,n)}${'•'.repeat(l.k.length-n)}`};
+function vale(){const v=BASE[G.d]-G.hint*CUSTO[G.d];$('hint').textContent=`${DF[G.d]}, vale ${v} pontos`;$('hb').hidden=G.hint>2;$('hb').textContent=`Dica ${G.hint+1} (−${CUSTO[G.d]})`}
+/* um algarismo do número: nunca o dos milhares na CMet nem o das centenas na Carris */
+function algarismo(l,x){const n=[...l.k].map((c,i)=>/\d/.test(c)?i:-1).filter(i=>i>=0);if(n.length<2)return'O número tem um só algarismo.';const e=n.length>2?n.slice(1):n,i=e[x%e.length];return'Número: '+[...l.k].map((c,j)=>j==i?c:'•').join('')}
+function dica(l,n,x){const[a,b]=l.tm,f=b&&x%2?[b,a]:[a,b];return n==1?`<i style="background:${l.hx}"></i>${OP[l.o]}, ${COR[l.hx]}.`:n==2?`${l.mu.length>1?'Concelhos':'Concelho'}: ${esc(l.mu.join(', '))}. ${l.km.toLocaleString('pt-PT')} km. Um terminal: ${esc(f[0])}.`:`${f[1]?'Outro terminal: '+esc(f[1])+'.':'É circular: volta ao mesmo terminal.'} ${algarismo(l,x>>>1)}`}
+$('hb').onclick=()=>{if(!G.open||G.hint>2)return;G.hint++;const l=G.l,e=document.createElement('p');e.innerHTML=dica(l,G.hint,hash(G.c+'/'+G.i));$('hl').append(e);if(G.hint==1)for(const s of shows)s.c=l.hx;vale();fit([l],400);paint();if(matchMedia('(pointer:fine)').matches)$('g').focus()};
 $('next').onclick=()=>G.over?finish():round();$('quit').onclick=()=>{clearInterval(tick);G.open=false;G.log.length?finish():view('home')};
 function finish(){clearInterval(tick);const s=store.get('stats',{});if(G.pts>(s.best||0)){s.best=G.pts;store.set('stats',s)}if(G.md=='d'&&store.get('dia',{}).k!=today()&&G.log.length==5)store.set('dia',{k:G.day,pts:G.pts,log:G.log.map(x=>[x.l.id,x.ok,x.k,x.p])});ending()}
 function ending(){view('end');const ok=G.log.filter(x=>x.ok).length;$('eh').textContent=G.md=='d'?'Desafio de hoje':ok==G.log.length?'Partida perfeita':'Fim da linha';$('et').textContent=G.pts+' pontos';$('ep').textContent=`${ok} certas em ${G.log.length}. Toca numa linha para a veres no mapa.`;
-$('lst').innerHTML=G.log.map((x,i)=>`<button data-i="${i}"><b>${esc(x.l.k)}</b><span>${esc(x.l.n)}</span><i class="${x.ok?'ok':'no'}">${x.ok?'+'+x.p:x.k?'disse '+esc(x.k):'sem tempo'}</i></button>`).join('');$('again').hidden=G.md=='d';$('cs').textContent=G.cs?.length?G.cs.slice(0,2).join(', ')+(G.cs.length>2?'…':''):'Copiar resultado';$('ct').hidden=true;
-shows=G.log.slice(-10).map(x=>({l:x.l,c:x.ok?'other':'route',w:4,ms:1200}));fit(G.log.slice(-10).map(x=>x.l));paint()}
-$('lst').onclick=e=>{const b=e.target.closest('button');if(b){const l=G.log[b.dataset.i].l;shows=[{l,c:'route',w:6,ms:900,ends:1,bus:1}];fit([l]);paint()}};
+$('lst').innerHTML=G.log.map((x,i)=>`<button data-i="${i}"><b style="${chapa(x.l)}">${esc(x.l.k)}</b><span>${esc(x.l.n)}</span><i class="${x.ok?'ok':'no'}">${x.ok?'+'+x.p:x.k?'disse '+esc(x.k):'sem tempo'}</i></button>`).join('');$('again').hidden=G.md=='d';$('cs').textContent=G.cs?.length?G.cs.slice(0,2).join(', ')+(G.cs.length>2?'…':''):'Copiar resultado';$('ct').hidden=true;
+shows=G.log.slice(-10).map(x=>({l:x.l,c:x.l.hx,w:5,ms:1200}));fit(G.log.slice(-10).map(x=>x.l));paint()}
+$('lst').onclick=e=>{const b=e.target.closest('button');if(b){const l=G.log[b.dataset.i].l;shows=[{l,c:l.hx,w:6,ms:900,ends:1,bus:LIV[l.o]}];fit([l]);paint()}};
 $('copy').onclick=async()=>{const g=G.log.map(x=>x.ok?'🟩':'🟥').join(''),t=`Qual é a carreira? ${G.md=='d'?`Desafio de ${G.day.slice(6)}/${G.day.slice(4,6)}`:''}\n${g} ${G.pts} pontos`+(G.md=='d'?'':`\nJoga as mesmas linhas com o código ${G.c}`)+(/^https?:/.test(location.protocol)&&self===top?'\n'+location.origin+location.pathname:'');try{await navigator.clipboard.writeText(t);$('cs').textContent='Copiado'}catch{$('ct').hidden=false;$('ct').value=t;$('ct').select();$('cs').textContent='Copia o texto em baixo'}};
 const seed=()=>Math.random().toString(36).slice(2,7),fresh=()=>`${pf.md}-${pf.df}-${pf.op}-${seed()}${sel.size?'-'+mask():''}`;
 $('f').onsubmit=e=>{e.preventDefault();for(const k of['op','df','md'])pf[k]=$('f').querySelector(`[name=${k}]:checked`).value;store.set('pref',pf);start(fresh())};$('again').onclick=()=>{const a=G.c.split('-');a[3]=seed();start(a.join('-'))};$('back').onclick=()=>view('home');
@@ -206,9 +215,9 @@ $('fc').onsubmit=e=>{e.preventDefault();const c=$('code').value.trim();if(!L.len
 
 /* explorar */
 const flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function search(){const q=flat($('q').value.trim()),r=L.filter(l=>!q||l.k.toLowerCase().startsWith(q)||l.f.includes(q));$('qn').textContent=r.length>80?`${r.length} linhas. A mostrar as primeiras 80.`:r.length==1?'1 linha':r.length?r.length+' linhas':'Nenhuma linha encontrada.';$('res').innerHTML=r.slice(0,80).map(l=>`<button data-i="${l.i}" aria-pressed="false"><b>${esc(l.k)}</b><span>${esc(l.n)}<small>${esc(info(l))}</small></span></button>`).join('')}
+function search(){const q=flat($('q').value.trim()),r=L.filter(l=>!q||l.k.toLowerCase().startsWith(q)||l.f.includes(q));$('qn').textContent=r.length>80?`${r.length} linhas. A mostrar as primeiras 80.`:r.length==1?'1 linha':r.length?r.length+' linhas':'Nenhuma linha encontrada.';$('res').innerHTML=r.slice(0,80).map(l=>`<button data-i="${l.i}" aria-pressed="false"><b style="${chapa(l)}">${esc(l.k)}</b><span>${esc(l.n)}<small>${esc(info(l))}</small></span></button>`).join('')}
 $('q').oninput=search;$('exp').onclick=()=>{view('find');sel.clear();search();shows=[];paint()};$('fb').onclick=()=>view('home');
-$('res').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('res').children)x.setAttribute('aria-pressed',x==b);const l=L[b.dataset.i];shows=[{l,c:'route',w:6,ms:900,ends:1,bus:1}];fit([l]);paint()};
+$('res').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('res').children)x.setAttribute('aria-pressed',x==b);const l=L[b.dataset.i];shows=[{l,c:l.hx,w:6,ms:900,ends:1,bus:LIV[l.o]}];fit([l]);paint()};
 
 /* arranque */
 new MutationObserver(colours).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class','style']});matchMedia('(prefers-color-scheme:dark)').onchange=colours;
@@ -217,5 +226,5 @@ if(self.visualViewport)visualViewport.onresize=()=>document.documentElement.styl
 colours();size();requestAnimationFrame(frame);document.fonts?.ready.then(()=>dirty=true);
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r.json()});
 Promise.all([get('mapa.json'),get('linhas.json')]).then(([m,r])=>{const d=a=>a.map(dec);M={land:pathOf(d(m.land),1),aml:pathOf(d(m.aml),1),lim:pathOf(d(m.lim)),con:m.con.map(([n,r])=>{const q=d(r);return{n,p:pathOf(q,1),pts:q.flat()}}),net:m.net.map(n=>pathOf(d(n))),pl:m.pl.sort((a,b)=>(b[0]=='Lisboa')-(a[0]=='Lisboa')||a[3]-b[3])};for(const p of M.pl)p.q=[p[2]*KX-OX,MY(p[1])-OY];
-L=r.map(([o,k,n,mu,st,km,df,tw,g,fr],i)=>({fr,o,k,n,mu,st,km,df,tw,i,id:o+k,pts:dec(g),f:flat(n+' '+mu.join(' ')+' '+OP[o])}));for(const b of['daily','go','exp'])$(b).disabled=false;dirty=true;view('home')}).catch(()=>{$('dinfo').textContent='Não foi possível carregar as linhas. Recarrega a página.'});
+L=r.map(([o,k,n,mu,st,km,df,tw,g,fr,hx,tm],i)=>({fr,hx,tm,o,k,n,mu,st,km,df,tw,i,id:o+k,pts:dec(g),f:flat(n+' '+mu.join(' ')+' '+OP[o])}));for(const b of['daily','go','exp'])$(b).disabled=false;dirty=true;view('home')}).catch(()=>{$('dinfo').textContent='Não foi possível carregar as linhas. Recarrega a página.'});
 }</script></body></html>
